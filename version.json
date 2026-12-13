@@ -1,0 +1,20 @@
+{
+  "version": "10.26",
+  "versionCode": 1026,
+  "releaseDate": "2026-12-13",
+  "minNativeVersion": "10.13",
+  "changelog": [
+    "Chuyển hệ thống cập nhật OTA và Kho Lore Online sang GitHub (miễn phí vĩnh viễn, không giới hạn lượt cập nhật).",
+    "Fix triệt để lỗi ảnh khung xám placeholder khi tra nhân vật: tải ảnh trực tiếp từ Bing Images CDN, thêm referrerPolicy no-referrer.",
+    "Nâng cấp Popup Tra Nhanh thành 3 tab ngay trong game (Tổng Quan / Ảnh / Web) + trình phóng to ảnh nội bộ: bấm 'Ảnh' hoặc 'Tra Web' trên thanh nổi sẽ xem trực tiếp trong popup, không bị văng ra app Google ngoài."
+  ],
+  "ota": {
+    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.26.zip",
+    "sizeBytes": 806425
+  },
+  "downloads": {
+    "website": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases",
+    "androidApk": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases",
+    "windowsPc": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases"
+  }
+}

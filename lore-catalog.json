@@ -1,0 +1,160 @@
+{
+  "catalogVersion": "8.3",
+  "updatedAt": "2026-12-12",
+  "packs": [
+    {
+      "id": "lookism-v8",
+      "name": "Lookism / Hoán Đổi Diệu Kỳ (Full 180Ch Manhwa + Full Wiki Ch.178-657 + 158 Ngoại Hình NV) — ULTRA V8 1536d",
+      "version": "8.3",
+      "vectorDim": 1536,
+      "chunkCount": 1655,
+      "cardCount": 158,
+      "sizeBytes": 5585672,
+      "downloadUrl": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/v8.3/Lookism_ULTRA_V8_1536d.lorepack.json.gz",
+      "updatedAt": "2026-12-12",
+      "changelog": [
+        "Nâng cấp toàn diện từ bản Wiki cũ (626 chunk) lên 1,655 Vector 1536d Qwen3-LLM gồm trọn 180 chương tiểu thuyết hóa trực tiếp từ tranh gốc (Ch.0–177) + Biên niên sử 26 Arc chi tiết tiếng Việt tới tận Ch.638/657 (Busan, Incheon, Gapryong).",
+        "Full 158 Thẻ Hồ Sơ Ngoại Hình Nhân Vật 100% tiếng Việt chi tiết (kết hợp tranh thật + Wiki, sửa sạch lỗi khớp nhầm cũ) + 12 Arc Timeline chuẩn."
+      ]
+    },
+    {
+      "id": "plaything-v8",
+      "name": "Plaything / Món Đồ Chơi (Full Ch.1-82 Manhwa TXT + 54 Ngoại Hình NV) — ULTRA V8 1536d",
+      "version": "8.2",
+      "vectorDim": 1536,
+      "chunkCount": 954,
+      "cardCount": 54,
+      "sizeBytes": 3644517,
+      "downloadUrl": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/v8.2/Plaything_ULTRA_V8_1536d.lorepack.json.gz",
+      "updatedAt": "2026-12-12",
+      "changelog": [
+        "Nâng cấp toàn diện từ bản Wiki cũ (77 chunk) lên 954 Vector 1536d Qwen3-LLM chuyển thể trực tiếp từ toàn bộ 88 thư mục manhwa Món Đồ Chơi Ch.1–Ch.82 (~1.08 triệu ký tự).",
+        "Full 54 Thẻ Hồ Sơ Ngoại Hình Nhân Vật chi tiết 100% từ tranh thật (Yoon Ga-ram/Karma, Kang Ah-hyun, Song Eun-jin, Moon Ye-jin, Lee Myung-joon, Lee Hye-na, Baek Do-ryeong, Kang Tae-han, Kang Mu-han, Oh Jin-seong, Park Yoon-woo, Yoon Ga-hyeok, Cha Seo-hyun, Erika...)."
+      ]
+    },
+    {
+      "id": "daupha-thuong-khung-v8",
+      "name": "Đấu Phá Thương Khung (ULTRA V8 • 1536d + Timeline)",
+      "version": "8.0",
+      "vectorDim": 1536,
+      "chunkCount": 0,
+      "sizeBytes": 49112426,
+      "downloadUrl": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/v8.0/DauPhaThuongKhung_ULTRA_V8_1536d.lorepack.json.gz",
+      "updatedAt": "2026-11-29"
+    },
+    {
+      "id": "thien-menh-dai-phan-phai-v8",
+      "name": "Thiên Mệnh Đại Phản Phái (Cố Trường Ca) — ULTRA V8 1536d (Full 1602Ch + 10 Arc Timeline)",
+      "version": "8.0",
+      "vectorDim": 1536,
+      "chunkCount": 0,
+      "sizeBytes": 63871558,
+      "downloadUrl": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/v8.0/ThienMenhDaiPhanPhai_ULTRA_V8_1536d.lorepack.json.gz",
+      "updatedAt": "2026-11-29",
+      "downloadParts": [
+        "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/v8.0/ThienMenhDaiPhanPhai_ULTRA_V8_1536d.lorepack.json.gz.part1",
+        "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/v8.0/ThienMenhDaiPhanPhai_ULTRA_V8_1536d.lorepack.json.gz.part2"
+      ]
+    },
+    {
+      "id": "dai-quan-gia-la-ma-hoang-v8",
+      "name": "Đại Quản Gia Là Ma Hoàng — ULTRA V8 1536d (Full + 117 Ngoại Hình + 16 Arc Timeline)",
+      "version": "8.0",
+      "vectorDim": 1536,
+      "chunkCount": 0,
+      "sizeBytes": 20916075,
+      "downloadUrl": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/v8.0/DaiQuanGiaLaMaHoang_ULTRA_V8_1536d.lorepack.json.gz",
+      "updatedAt": "2026-11-29"
+    },
+    {
+      "id": "re-zero-v8",
+      "name": "Re:Zero Kara Hajimeru Isekai Seikatsu — ULTRA V8 1536d (Arc 1–10 Full + Timeline)",
+      "version": "8.0",
+      "vectorDim": 1536,
+      "chunkCount": 0,
+      "sizeBytes": 30257250,
+      "downloadUrl": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/v8.0/ReZero_ULTRA_V8_1536d.lorepack.json.gz",
+      "updatedAt": "2026-11-29"
+    },
+    {
+      "id": "van-co-toi-cuong-tong-v8",
+      "name": "Vạn Cổ Tối Cường Tông — ULTRA V8 1536d (Full 2007Ch + 5 Arc Timeline)",
+      "version": "8.0",
+      "vectorDim": 1536,
+      "chunkCount": 0,
+      "sizeBytes": 44493637,
+      "downloadUrl": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/v8.0/VanCoToiCuongTong_ULTRA_V8_1536d.lorepack.json.gz",
+      "updatedAt": "2026-11-29"
+    },
+    {
+      "id": "toan-chuc-phap-su-v8",
+      "name": "Toàn Chức Pháp Sư — ULTRA V8 1536d (Full 1615Ch + 8 Arc Timeline)",
+      "version": "8.0",
+      "vectorDim": 1536,
+      "chunkCount": 0,
+      "sizeBytes": 40313001,
+      "downloadUrl": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/v8.0/ToanChucPhapSu_ULTRA_V8_1536d.lorepack.json.gz",
+      "updatedAt": "2026-11-29"
+    },
+    {
+      "id": "nhan-vat-phan-dien-tieu-thu-v8",
+      "name": "Nhân Vật Phản Diện Tiểu Thư — ULTRA V8 1536d (Full 998Ch + 9 Arc Timeline)",
+      "version": "8.0",
+      "vectorDim": 1536,
+      "chunkCount": 0,
+      "sizeBytes": 22790036,
+      "downloadUrl": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/v8.0/NhanVatPhanDienTieuThu_ULTRA_V8_1536d.lorepack.json.gz",
+      "updatedAt": "2026-11-29"
+    },
+    {
+      "id": "classroom-of-the-elite-v8",
+      "name": "Classroom of the Elite — ULTRA V8 1536d (Full 980Ch + 10 Arc Timeline)",
+      "version": "8.0",
+      "vectorDim": 1536,
+      "chunkCount": 11435,
+      "sizeBytes": 11047950,
+      "downloadUrl": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/v8.0/Classroom_of_the_Elite_ULTRA_V8_1536d.lorepack.json.gz",
+      "updatedAt": "2026-11-29"
+    },
+    {
+      "id": "naruto-v8",
+      "name": "Naruto — ULTRA V8 1536d (Full Canon + Timeline)",
+      "version": "8.0",
+      "vectorDim": 1536,
+      "chunkCount": 0,
+      "sizeBytes": 18500164,
+      "downloadUrl": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/v8.0/Naruto_ULTRA_V8_1536d.lorepack.json.gz",
+      "updatedAt": "2026-11-29"
+    },
+    {
+      "id": "overlord-v8",
+      "name": "Overlord — ULTRA V8 1536d (Full LN + Timeline)",
+      "version": "8.0",
+      "vectorDim": 1536,
+      "chunkCount": 0,
+      "sizeBytes": 17671740,
+      "downloadUrl": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/v8.0/Overlord_ULTRA_V8_1536d.lorepack.json.gz",
+      "updatedAt": "2026-11-29"
+    },
+    {
+      "id": "genshin-impact-v8",
+      "name": "Genshin Impact — ULTRA V8 1536d (7 Quốc Gia + Timeline Teyvat)",
+      "version": "8.0",
+      "vectorDim": 1536,
+      "chunkCount": 0,
+      "sizeBytes": 13692910,
+      "downloadUrl": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/v8.0/GenshinImpact_ULTRA_V8_1536d.lorepack.json.gz",
+      "updatedAt": "2026-11-29"
+    },
+    {
+      "id": "slime-wn-v8",
+      "name": "Tensei Shitara Slime Datta Ken (WN) — ULTRA V8 1536d (Full + 8 Arc Timeline)",
+      "version": "8.0",
+      "vectorDim": 1536,
+      "chunkCount": 5860,
+      "sizeBytes": 5614756,
+      "downloadUrl": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/v8.0/Slime_WN_ULTRA_V8_1536d.lorepack.json.gz",
+      "updatedAt": "2026-11-29"
+    }
+  ]
+}
