@@ -1,7 +1,24 @@
 {
-  "catalogVersion": "8.3",
-  "updatedAt": "2026-12-12",
+  "catalogVersion": "8.4",
+  "updatedAt": "2026-12-13",
   "packs": [
+    {
+      "id": "taydu-honghoang-v8",
+      "name": "Siêu Vũ Trụ Tây Du Ký + Phong Thần + Hồng Hoang (100 Hồi 81 Kiếp Nạn + 163 Ngoại Hình NV) — ULTRA V8 1536d",
+      "version": "8.4",
+      "description": "Siêu file thần thoại Đông Phương liên thông 3 đại kỷ nguyên: Hồng Hoang Thái Cổ, Phong Thần Diễn Nghĩa, Bảo Liên Đăng & trọn bộ Tây Du Ký 100 hồi (81 kiếp nạn). Gồm 163 thẻ nhân vật Full Ngoại Hình (Thánh Nhân, Tam Thanh, Thập Nhị Kim Tiên, Thiên Đình, Linh Sơn, Thất Đại Thánh, Tuyệt Sắc Nữ Yêu), hệ thống cảnh giới & kho Tiên Thiên Chí Bảo.",
+      "changelog": [
+        "Ra mắt Siêu File Tây Du Ký + Phong Thần + Hồng Hoang ULTRA V8 (1536d Qwen3-LLM)",
+        "163 Thẻ Ngoại Hình chi tiết + 78 bài Lore/Biên Niên Sử 100 hồi + 18 Arc Timeline liên thông"
+      ],
+      "packType": "lore",
+      "vectorDim": 1536,
+      "chunkCount": 411,
+      "cardCount": 163,
+      "sizeBytes": 5581458,
+      "downloadUrl": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/v8.4/TayDu_PhongThan_HongHoang_ULTRA_V8_1536d.lorepack.json",
+      "updatedAt": "2026-12-13"
+    },
     {
       "id": "lookism-v8",
       "name": "Lookism / Hoán Đổi Diệu Kỳ (Full 180Ch Manhwa + Full Wiki Ch.178-657 + 158 Ngoại Hình NV) — ULTRA V8 1536d",
