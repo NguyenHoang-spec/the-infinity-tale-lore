@@ -1,16 +1,16 @@
 {
-  "version": "10.26",
-  "versionCode": 1026,
+  "version": "10.27",
+  "versionCode": 1027,
   "releaseDate": "2026-12-13",
   "minNativeVersion": "10.13",
   "changelog": [
-    "Chuyển hệ thống cập nhật OTA và Kho Lore Online sang GitHub (miễn phí vĩnh viễn, không giới hạn lượt cập nhật).",
-    "Fix triệt để lỗi ảnh khung xám placeholder khi tra nhân vật: tải ảnh trực tiếp từ Bing Images CDN, thêm referrerPolicy no-referrer.",
-    "Nâng cấp Popup Tra Nhanh thành 3 tab ngay trong game (Tổng Quan / Ảnh / Web) + trình phóng to ảnh nội bộ: bấm 'Ảnh' hoặc 'Tra Web' trên thanh nổi sẽ xem trực tiếp trong popup, không bị văng ra app Google ngoài."
+    "Lọc ảnh nhân vật thông minh hơn khi tra nhanh: ưu tiên tìm khớp chính xác tên nhân vật (\"Tên\" + tên bộ) kèm biệt danh tiếng Anh/Hàn từ thẻ LorePack.",
+    "Chấm điểm độ khớp tiêu đề & link gốc (bỏ qua họ phổ biến như Park, Kim, Lee, Yoon, Tiêu, Lâm...) để tự động ẩn ảnh bị lẫn nhân vật khác cùng bộ; thêm nút 'Hiện thêm ảnh mở rộng' khi cần.",
+    "Chặn trang Wiki không khớp tên nhân vật khỏi việc chèn ảnh sai."
   ],
   "ota": {
-    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.26.zip",
-    "sizeBytes": 806425
+    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.27.zip",
+    "sizeBytes": 807699
   },
   "downloads": {
     "website": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases",
