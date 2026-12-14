@@ -1,16 +1,14 @@
 {
-  "version": "10.28",
-  "versionCode": 1028,
+  "version": "10.29",
+  "versionCode": 1029,
   "releaseDate": "2026-12-14",
   "minNativeVersion": "10.13",
   "changelog": [
-    "Chia nhỏ NSFW Prompt theo cơ chế 4 trạng thái thông minh (Ngủ đông / Dạo đầu / Cao trào / Hậu ái) giúp giảm mạnh tỷ lệ AI từ chối trả lời ở các lượt chơi bình thường và tiết kiệm token.",
-    "Gỡ sạch các từ khóa 'bẫy filter' và luật viết lặp, đồng thời giữ nguyên 100% độ chi tiết, từ vựng trực diện, slow-motion & đa giác quan 4D khi vào cảnh.",
-    "Tự động phân biệt bối cảnh Cổ Trang / Tiên Hiệp vs Hiện Đại (không còn lạc quẻ nhắc đồ dùng hiện đại trong thế giới cổ trang)."
+    "Hoàn nguyên NSFW Prompt về nguyên bản trước v10.28 (giữ nguyên toàn bộ tính năng Tra Nhanh Nhân Vật, lọc ảnh chính xác v10.27 và OTA GitHub)."
   ],
   "ota": {
-    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.28.zip",
-    "sizeBytes": 805933
+    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.29.zip",
+    "sizeBytes": 807697
   },
   "downloads": {
     "website": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases",
