@@ -1,7 +1,24 @@
 {
-  "catalogVersion": "8.5",
+  "catalogVersion": "8.6",
   "updatedAt": "2026-12-14",
   "packs": [
+    {
+      "id": "cuuchau-tongvo-v8",
+      "name": "Siêu Vũ Trụ Cửu Châu Tổng Võ — All Kiếm Hiệp Gói B (190 Ngoại Hình NV • 89 Mỹ Nhân) — ULTRA V8 1536d",
+      "version": "8.6",
+      "description": "Siêu file Tổng Võ gộp trọn 6 vũ trụ kiếm hiệp đỉnh cao: Kim Dung (Thiên Long, Xạ Điêu, Thần Điêu, Ỷ Thiên, Tiếu Ngạo, Lộc Đỉnh Ký, Hiệp Khách Hành), Cổ Long (Tiểu Lý Phi Đao, Lục Tiểu Phụng, Sở Lưu Hương, Tuyệt Đại Song Kiêu), Huỳnh Dị (Đại Đường Song Long), Tuyết Trung Hãn Đao Hành, Tần Thời Minh Nguyệt & Phong Vân. Gồm 190 thẻ nhân vật (89 Tuyệt Sắc Mỹ Nhân trưởng thành siêu chi tiết), 70 bài Bách Khoa Võ Học/Thần Binh/Hồng Nhan Bảng & 20 Arc Timeline liên thông.",
+      "changelog": [
+        "Ra mắt Siêu File Cửu Châu Tổng Võ Gói B ULTRA V8 (1536d Qwen3-LLM)",
+        "190 Thẻ Ngoại Hình (89 Mỹ Nhân siêu chi tiết) + 70 bài Bách Khoa Võ Học + 20 Arc Timeline"
+      ],
+      "packType": "lore",
+      "vectorDim": 1536,
+      "chunkCount": 396,
+      "cardCount": 190,
+      "sizeBytes": 5490219,
+      "downloadUrl": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/v8.6/CuuChau_TongVo_AllKiemHiep_ULTRA_V8_1536d.lorepack.json",
+      "updatedAt": "2026-12-14"
+    },
     {
       "id": "kusuriya-v8",
       "name": "Kusuriya no Hitorigoto / Dược Sư Tự Sự (Full LN Vol.1-15 + Anime S1-S2 + 57 Ngoại Hình NV) — ULTRA V8 1536d",
