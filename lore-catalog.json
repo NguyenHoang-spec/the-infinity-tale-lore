@@ -1,7 +1,24 @@
 {
-  "catalogVersion": "8.4",
-  "updatedAt": "2026-12-13",
+  "catalogVersion": "8.5",
+  "updatedAt": "2026-12-14",
   "packs": [
+    {
+      "id": "kusuriya-v8",
+      "name": "Kusuriya no Hitorigoto / Dược Sư Tự Sự (Full LN Vol.1-15 + Anime S1-S2 + 57 Ngoại Hình NV) — ULTRA V8 1536d",
+      "version": "8.5",
+      "description": "Siêu file thế giới cổ trang hậu cung Lệ Quốc: đầy đủ Miêu Miêu, Nhâm Thị, Tứ Đại Phu Nhân (Ngọc Diệp, Lê Hoa, Lý Thụ, A Đa, Lâu Lan), Tam Công Chúa Hoa Nhai Lục Thanh Quán (Bạch Linh, Mai Mai, Nữ Hoa), Gia Tộc La / Mã / Tử / Ngọc, bách khoa độc dược – xuân dược cổ đại & 15 Arc trọn bộ Light Novel Vol.1–15.",
+      "changelog": [
+        "Ra mắt Siêu File Kusuriya no Hitorigoto ULTRA V8 (1536d Qwen3-LLM)",
+        "57 Thẻ Ngoại Hình siêu chi tiết + 40 bài Lore/Kỳ Án + 15 Arc Timeline Vol.1–15"
+      ],
+      "packType": "lore",
+      "vectorDim": 1536,
+      "chunkCount": 190,
+      "cardCount": 57,
+      "sizeBytes": 2631168,
+      "downloadUrl": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/v8.5/Kusuriya_no_Hitorigoto_ULTRA_V8_1536d.lorepack.json",
+      "updatedAt": "2026-12-14"
+    },
     {
       "id": "taydu-honghoang-v8",
       "name": "Siêu Vũ Trụ Tây Du Ký + Phong Thần + Hồng Hoang (100 Hồi 81 Kiếp Nạn + 163 Ngoại Hình NV) — ULTRA V8 1536d",
