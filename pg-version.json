@@ -1,16 +1,15 @@
 {
-  "version": "1.9.9",
-  "versionCode": 36,
-  "minNativeVersionCode": 36,
+  "version": "1.9.10",
+  "versionCode": 37,
+  "minNativeVersionCode": 37,
   "releaseDate": "2026-12-15",
   "changelog": [
-    "Fix triệt để 100% lỗi thêm acc Google mới đè lên acc cũ: khóa cứng trong saveEmail cấm tuyệt đối ghi đè lên khay đang chứa email khác (email mới luôn vào khay trống riêng, email cũ tự nhảy đúng khay cũ).",
-    "Fix lỗi syncAccountFromUrl tự ép nhảy về khay 0 mỗi khi URL AI Studio không chứa /u/X/."
+    "Fix tận gốc lỗi thanh chip trên cùng nhảy về khay 0 khi thêm acc mới: cấp ID dương (0, 1, 2, 3, 4...) cho khay trống mới thay vì ID âm (-1 bị ép về 0), đảm bảo bấm thêm acc là chip trên cùng đổi ngay sang khay trống (TK #4 ▾) và lưu acc mới vào đúng khay riêng."
   ],
   "ota": {
     "scriptUrl": ""
   },
   "downloads": {
-    "apkUrl": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/pg-v1.9.9/PG-Executor-v1.9.9-VN.apk"
+    "apkUrl": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/pg-v1.9.10/PG-Executor-v1.9.10-VN.apk"
   }
 }
