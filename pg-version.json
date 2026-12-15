@@ -1,16 +1,16 @@
 {
-  "version": "1.9.11",
-  "versionCode": 38,
-  "minNativeVersionCode": 38,
+  "version": "1.9.12",
+  "versionCode": 39,
+  "minNativeVersionCode": 39,
   "releaseDate": "2026-12-15",
   "changelog": [
-    "Fix triệt để lỗi kéo thả sắp xếp hàng tài khoản bị hở khoảng trống giữa danh sách: chỉ trượt mượt bằng translationY khi đang kéo và chốt thứ tự 1 lần duy nhất lúc nhả tay.",
-    "Fix lỗi 3 nút ở đáy popup Quản lý Tài khoản bị tràn/cắt mất chữ: gom thành thanh 3 nút gọn đẹp 1 hàng cố định ở đáy ('🔍 Xếp Pro' | '➕ Khay trống' | 'Đóng')."
+    "Fix lỗi các hàng tài khoản từ #11 trở đi (hoặc acc có ID khay khác authuser Google) bị kẹt nhãn '...' không hiện Pro/Free: gắn trực tiếp onActivePageTierDetected để acc đang mở luôn tự lưu chuẩn nhãn Pro/Free/Ultra vào đúng khay của nó.",
+    "Tăng thời gian chờ quét gói trong nút '🔍 Xếp Pro' lên 2.4 giây cho kịp nhận đầy đủ kết quả."
   ],
   "ota": {
     "scriptUrl": ""
   },
   "downloads": {
-    "apkUrl": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/pg-v1.9.11/PG-Executor-v1.9.11-VN.apk"
+    "apkUrl": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/pg-v1.9.12/PG-Executor-v1.9.12-VN.apk"
   }
 }
