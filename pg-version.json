@@ -1,15 +1,16 @@
 {
-  "version": "1.9.10",
-  "versionCode": 37,
-  "minNativeVersionCode": 37,
+  "version": "1.9.11",
+  "versionCode": 38,
+  "minNativeVersionCode": 38,
   "releaseDate": "2026-12-15",
   "changelog": [
-    "Fix tận gốc lỗi thanh chip trên cùng nhảy về khay 0 khi thêm acc mới: cấp ID dương (0, 1, 2, 3, 4...) cho khay trống mới thay vì ID âm (-1 bị ép về 0), đảm bảo bấm thêm acc là chip trên cùng đổi ngay sang khay trống (TK #4 ▾) và lưu acc mới vào đúng khay riêng."
+    "Fix triệt để lỗi kéo thả sắp xếp hàng tài khoản bị hở khoảng trống giữa danh sách: chỉ trượt mượt bằng translationY khi đang kéo và chốt thứ tự 1 lần duy nhất lúc nhả tay.",
+    "Fix lỗi 3 nút ở đáy popup Quản lý Tài khoản bị tràn/cắt mất chữ: gom thành thanh 3 nút gọn đẹp 1 hàng cố định ở đáy ('🔍 Xếp Pro' | '➕ Khay trống' | 'Đóng')."
   ],
   "ota": {
     "scriptUrl": ""
   },
   "downloads": {
-    "apkUrl": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/pg-v1.9.10/PG-Executor-v1.9.10-VN.apk"
+    "apkUrl": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/pg-v1.9.11/PG-Executor-v1.9.11-VN.apk"
   }
 }
