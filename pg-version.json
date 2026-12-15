@@ -1,16 +1,16 @@
 {
-  "version": "1.9.6",
-  "versionCode": 33,
-  "minNativeVersionCode": 33,
+  "version": "1.9.7",
+  "versionCode": 34,
+  "minNativeVersionCode": 34,
   "releaseDate": "2026-12-15",
   "changelog": [
-    "Thêm popup cảnh báo đếm ngược 5 giây trước khi cho bấm cho cả 2 nút nguy hiểm: 'Đăng xuất tất cả acc Google' và 'Đăng xuất tất cả (Xóa Cookie & Danh sách)', tránh tuyệt đối bấm nhầm mất sạch acc.",
-    "Chuyển hệ thống tự cập nhật app PG sang GitHub (miễn phí vĩnh viễn, tự báo bản mới & tải cài trực tiếp trong app từ v1.9.7 trở đi)."
+    "Fix lỗi bấm 'Đăng nhập thêm tài khoản Google mới' khi đang ở acc khác bị ghi đè lên acc cũ: tự động tìm/tạo khay trống riêng và khóa bảo vệ không bao giờ đè lên email của khay đang có.",
+    "Cất gọn 2 nút nguy hiểm ('Đăng xuất tất cả acc Google' và 'Xóa hết hàng & Cookie') ra khỏi danh sách acc chính vào mục phụ riêng '⚙️ Tùy chọn nâng cao' — vẫn kèm popup đếm ngược 5 giây chống bấm nhầm tuyệt đối."
   ],
   "ota": {
     "scriptUrl": ""
   },
   "downloads": {
-    "apkUrl": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/pg-v1.9.6/PG-Executor-v1.9.6-VN.apk"
+    "apkUrl": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/pg-v1.9.7/PG-Executor-v1.9.7-VN.apk"
   }
 }
