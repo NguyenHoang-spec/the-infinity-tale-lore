@@ -1,16 +1,16 @@
 {
-  "version": "1.9.7",
-  "versionCode": 34,
-  "minNativeVersionCode": 34,
+  "version": "1.9.8",
+  "versionCode": 35,
+  "minNativeVersionCode": 35,
   "releaseDate": "2026-12-15",
   "changelog": [
-    "Fix lỗi bấm 'Đăng nhập thêm tài khoản Google mới' khi đang ở acc khác bị ghi đè lên acc cũ: tự động tìm/tạo khay trống riêng và khóa bảo vệ không bao giờ đè lên email của khay đang có.",
-    "Cất gọn 2 nút nguy hiểm ('Đăng xuất tất cả acc Google' và 'Xóa hết hàng & Cookie') ra khỏi danh sách acc chính vào mục phụ riêng '⚙️ Tùy chọn nâng cao' — vẫn kèm popup đếm ngược 5 giây chống bấm nhầm tuyệt đối."
+    "Fix đồng bộ PG_NATIVE_VERSION_CODE = 35 để app không còn báo nhầm cập nhật lặp (v1.9.7 -> v1.9.7).",
+    "Tự động nhảy ngay sang khay trống mới (đổi cả thanh chip trên cùng) khi bấm '🔄 Chọn tài khoản Google (Account Chooser)' lẫn '➕ Đăng nhập thêm tài khoản Google mới', đảm bảo không bao giờ đè lên acc đang chọn."
   ],
   "ota": {
     "scriptUrl": ""
   },
   "downloads": {
-    "apkUrl": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/pg-v1.9.7/PG-Executor-v1.9.7-VN.apk"
+    "apkUrl": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/pg-v1.9.8/PG-Executor-v1.9.8-VN.apk"
   }
 }
