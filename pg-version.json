@@ -1,0 +1,16 @@
+{
+  "version": "1.9.6",
+  "versionCode": 33,
+  "minNativeVersionCode": 33,
+  "releaseDate": "2026-12-15",
+  "changelog": [
+    "Thêm popup cảnh báo đếm ngược 5 giây trước khi cho bấm cho cả 2 nút nguy hiểm: 'Đăng xuất tất cả acc Google' và 'Đăng xuất tất cả (Xóa Cookie & Danh sách)', tránh tuyệt đối bấm nhầm mất sạch acc.",
+    "Chuyển hệ thống tự cập nhật app PG sang GitHub (miễn phí vĩnh viễn, tự báo bản mới & tải cài trực tiếp trong app từ v1.9.7 trở đi)."
+  ],
+  "ota": {
+    "scriptUrl": ""
+  },
+  "downloads": {
+    "apkUrl": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/pg-v1.9.6/PG-Executor-v1.9.6-VN.apk"
+  }
+}
