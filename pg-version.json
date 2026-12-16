@@ -1,15 +1,16 @@
 {
-  "version": "1.9.13",
-  "versionCode": 40,
-  "minNativeVersionCode": 40,
-  "releaseDate": "2026-12-15",
+  "version": "1.9.14",
+  "versionCode": 41,
+  "minNativeVersionCode": 41,
+  "releaseDate": "2026-12-16",
   "changelog": [
-    "Fix lỗi acc đang mở là Pro nhưng bấm '🔍 Xếp Pro' lại bị quét ngầm authuser đè nhầm thành Free: khóa cứng không cho quét ngầm ghi đè acc đang mở, luôn lấy chuẩn 100% gói thật đang hiển thị trên bảng PG Executor."
+    "Khóa cứng chống lệch authuser: quét ngầm chỉ điền vào khay đang trống ('...'), tuyệt đối không ghi đè/hạ cấp acc đã biết từ Pro xuống Free khi đứng ở acc khác.",
+    "Nâng cấp __pgReportActiveTier tự gọi refresh(true) cho acc đang mở hiện tại để luôn cập nhật đúng 100% gói Pro/Free/Ultra thật."
   ],
   "ota": {
     "scriptUrl": ""
   },
   "downloads": {
-    "apkUrl": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/pg-v1.9.13/PG-Executor-v1.9.13-VN.apk"
+    "apkUrl": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/pg-v1.9.14/PG-Executor-v1.9.14-VN.apk"
   }
 }
