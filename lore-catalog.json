@@ -1,23 +1,27 @@
 {
-  "catalogVersion": "8.7",
-  "updatedAt": "2026-12-15",
+  "catalogVersion": "8.8",
+  "updatedAt": "2026-12-16",
   "packs": [
     {
       "id": "cuuchau-tongvo-v8",
-      "name": "Siêu Vũ Trụ Cửu Châu Tổng Võ — All Kiếm Hiệp Gói B (190 Ngoại Hình NV • 89 Mỹ Nhân) — ULTRA V8 1536d",
-      "version": "8.6",
-      "description": "Siêu file Tổng Võ gộp trọn 6 vũ trụ kiếm hiệp đỉnh cao: Kim Dung (Thiên Long, Xạ Điêu, Thần Điêu, Ỷ Thiên, Tiếu Ngạo, Lộc Đỉnh Ký, Hiệp Khách Hành), Cổ Long (Tiểu Lý Phi Đao, Lục Tiểu Phụng, Sở Lưu Hương, Tuyệt Đại Song Kiêu), Huỳnh Dị (Đại Đường Song Long), Tuyết Trung Hãn Đao Hành, Tần Thời Minh Nguyệt & Phong Vân. Gồm 190 thẻ nhân vật (89 Tuyệt Sắc Mỹ Nhân trưởng thành siêu chi tiết), 70 bài Bách Khoa Võ Học/Thần Binh/Hồng Nhan Bảng & 20 Arc Timeline liên thông.",
+      "name": "SIÊU VŨ TRỤ CỬU CHÂU TỔNG VÕ — ALL KIẾM HIỆP GÓI B (313MB Raw • Full 13 Đại Tác + 190 Ngoại Hình NV • 89 Mỹ Nhân) — ULTRA V8 1536d",
+      "version": "8.8",
+      "description": "Siêu file Tổng Võ KHỔNG LỒ (313.5 MB raw / nén .gz 79.1 MB): giữ nguyên 396 chunk lõi Qwen3-0.6B (190 Thẻ Ngoại Hình với 89 Tuyệt Sắc Mỹ Nhân trưởng thành, 70 bài Bách Khoa Võ Học/Thần Binh/Hồng Nhan Bảng, 20 Arc Timeline) + nhồi FULL NGUYÊN VĂN 13 đại tác (Thiên Long Bát Bộ, Xạ Điêu, Thần Điêu, Ỷ Thiên, Tiếu Ngạo, Lộc Đỉnh Ký, Hiệp Khách Hành, Liên Thành Quyết, Bích Huyết Kiếm, Phi Hồ Ngoại Truyện, Tuyết Sơn Phi Hồ, Thư Kiếm Ân Cừu Lục & Tuyết Trung Hãn Đao Hành — 25.373 chunk 1536d)!",
       "changelog": [
-        "Ra mắt Siêu File Cửu Châu Tổng Võ Gói B ULTRA V8 (1536d Qwen3-LLM)",
-        "190 Thẻ Ngoại Hình (89 Mỹ Nhân siêu chi tiết) + 70 bài Bách Khoa Võ Học + 20 Arc Timeline"
+        "Siêu nâng cấp v8.8: nhồi FULL nguyên văn 13 đại tác kiếm hiệp (64 MB text -> 313.56 MB raw / 25.373 chunk Hybrid 1536d)",
+        "Giữ nguyên 396 chunk lõi Qwen3-0.6B (190 Thẻ Ngoại Hình • 89 Mỹ Nhân • 20 Arc Timeline) của v8.6"
       ],
       "packType": "lore",
       "vectorDim": 1536,
-      "chunkCount": 396,
+      "chunkCount": 25373,
       "cardCount": 190,
-      "sizeBytes": 5490219,
-      "downloadUrl": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/v8.6/CuuChau_TongVo_AllKiemHiep_ULTRA_V8_1536d.lorepack.json",
-      "updatedAt": "2026-12-14"
+      "sizeBytes": 82982295,
+      "downloadUrl": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/v8.8/CuuChau_TongVo_AllKiemHiep_ULTRA_V8_1536d.lorepack.json.gz",
+      "downloadParts": [
+        "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/v8.8/CuuChau_TongVo_AllKiemHiep_ULTRA_V8_1536d.lorepack.json.gz.part1",
+        "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/v8.8/CuuChau_TongVo_AllKiemHiep_ULTRA_V8_1536d.lorepack.json.gz.part2"
+      ],
+      "updatedAt": "2026-12-16"
     },
     {
       "id": "kusuriya-v8",
