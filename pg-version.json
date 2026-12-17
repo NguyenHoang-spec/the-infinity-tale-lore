@@ -1,16 +1,16 @@
 {
-  "version": "2.1.2",
-  "versionCode": 47,
-  "minNativeVersionCode": 47,
+  "version": "2.1.3",
+  "versionCode": 48,
+  "minNativeVersionCode": 48,
   "releaseDate": "2026-12-17",
   "changelog": [
-    "Fix triệt để lỗi Google báo 'Chúng tôi đã phát hiện thấy vấn đề với cài đặt cookie của bạn' khi chuyển acc / nạp Cookie: bỏ Domain= sai chuẩn trên các cookie __Host- và host-only, tự bỏ qua & dọn cookie GAPS / __Host-GAPS bị lỗi.",
-    "Chuyển acc thông minh ở Mục 2: nếu WebView đang còn phiên Google hợp lệ sẽ chuyển thẳng sang khay /u/X/ tức thì, chỉ bơm lại bộ Cookie khi phiên bị đăng xuất."
+    "Thêm nút '🧼 Xóa Cache & Cookie (Sửa lỗi Google / ĐN lại)' ngay trong Mục 1 (và trong ⚙️ Tùy chọn nâng cao): xóa sạch hoàn toàn CookieManager + WebStorage + Cache + History rồi đợi flush xong mới mở lại trang đăng nhập Google sạch.",
+    "Giữ nguyên danh sách hàng tài khoản, Kho Cookie (Mục 2) và cấu hình Local API khi xóa Cache & Cookie để bạn đăng nhập lại nhanh, hết hẳn màn hình lỗi 'vấn đề với cài đặt cookie của bạn'."
   ],
   "ota": {
     "scriptUrl": ""
   },
   "downloads": {
-    "apkUrl": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/pg-v2.1.2/PG-Executor-v2.1.2-VN.apk"
+    "apkUrl": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/pg-v2.1.3/PG-Executor-v2.1.3-VN.apk"
   }
 }
