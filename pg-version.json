@@ -1,17 +1,17 @@
 {
-  "version": "2.0.2",
-  "versionCode": 44,
-  "minNativeVersionCode": 44,
+  "version": "2.1.0",
+  "versionCode": 45,
+  "minNativeVersionCode": 45,
   "releaseDate": "2026-12-17",
   "changelog": [
-    "Sửa đúng 100% mã model thật của Google AI Studio Playground (giống Catalog.kt của GGGateway): pg-gemini-4-neon, pg-gemini-4-argon, pg-gemini-4-carbon, pg-gemini-4-hydrogen, pg-gemini-3.8-flash, pg-gemini-3.6-flash, pg-gemini-3.5-flash-lite, pg-gemini-3.1-pro-preview (không còn dư '-preview' gây lỗi API Error 404!).",
-    "Tự động chuyển đổi alias cũ (gemini-4-neon-preview -> gemini-4-neon, gemini-4-carbon-preview -> gemini-4-carbon) để khỏi lỗi dù chưa chọn lại model.",
-    "Hỗ trợ thêm route /v1/models/{model}:generateContent song song /v1beta/models/."
+    "Chia popup Quản lý Tài khoản thành 2 Mục rõ ràng: [👤 Tài khoản Google] (giữ nguyên toàn bộ 15+ acc đã đăng nhập, kéo-thả, Pro/Free) và [🍪 Kho Cookie] (lưu nhiều bộ Cookie độc lập).",
+    "Hỗ trợ Xuất & Lưu full Cookie (gồm cả cookie phiên ẩn HttpOnly như SID, SAPISID, __Secure-1PSID) trực tiếp từ Mục 1 sang Mục 2 chỉ với 1 chạm, hoặc Copy JSON mang sang máy khác / GGGateway.",
+    "Trong Mục 2 (Kho Cookie): hỗ trợ lưu nhiều bộ Cookie (từ Mục 1 hoặc dán từ Chrome / Cookie-Editor / Netscape / Header), bấm '⚡ Nạp dùng' để hồi sinh phiên đăng nhập ngay không cần gõ mật khẩu hay 2FA, '📋 Copy JSON' và '🗑 Xóa'."
   ],
   "ota": {
     "scriptUrl": ""
   },
   "downloads": {
-    "apkUrl": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/pg-v2.0.2/PG-Executor-v2.0.2-VN.apk"
+    "apkUrl": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/pg-v2.1.0/PG-Executor-v2.1.0-VN.apk"
   }
 }
