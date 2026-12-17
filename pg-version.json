@@ -1,17 +1,16 @@
 {
-  "version": "2.1.1",
-  "versionCode": 46,
-  "minNativeVersionCode": 46,
+  "version": "2.1.2",
+  "versionCode": 47,
+  "minNativeVersionCode": 47,
   "releaseDate": "2026-12-17",
   "changelog": [
-    "Nâng cấp Mục 2 [🍪 TK Cookie] thành danh sách từng tài khoản riêng biệt (hiện Email + nhãn PRO/FREE + khay /u/X) y hệt Mục 1.",
-    "Bấm '📤 Đồng bộ từ Mục 1' sẽ tự động tách toàn bộ các tài khoản đã đăng nhập (15+ acc) sang Mục 2 kèm full Cookie phiên ẩn HttpOnly.",
-    "Chạm thẳng vào bất kỳ tài khoản nào ở Mục 2 để tự động bơm lại Cookie & chuyển thẳng sang đúng acc đó — linh hoạt đổi tài khoản mà không bao giờ bị hỏi lại mật khẩu hay 2FA!"
+    "Fix triệt để lỗi Google báo 'Chúng tôi đã phát hiện thấy vấn đề với cài đặt cookie của bạn' khi chuyển acc / nạp Cookie: bỏ Domain= sai chuẩn trên các cookie __Host- và host-only, tự bỏ qua & dọn cookie GAPS / __Host-GAPS bị lỗi.",
+    "Chuyển acc thông minh ở Mục 2: nếu WebView đang còn phiên Google hợp lệ sẽ chuyển thẳng sang khay /u/X/ tức thì, chỉ bơm lại bộ Cookie khi phiên bị đăng xuất."
   ],
   "ota": {
     "scriptUrl": ""
   },
   "downloads": {
-    "apkUrl": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/pg-v2.1.1/PG-Executor-v2.1.1-VN.apk"
+    "apkUrl": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/pg-v2.1.2/PG-Executor-v2.1.2-VN.apk"
   }
 }
