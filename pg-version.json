@@ -1,17 +1,17 @@
 {
-  "version": "2.1.0",
-  "versionCode": 45,
-  "minNativeVersionCode": 45,
+  "version": "2.1.1",
+  "versionCode": 46,
+  "minNativeVersionCode": 46,
   "releaseDate": "2026-12-17",
   "changelog": [
-    "Chia popup Quản lý Tài khoản thành 2 Mục rõ ràng: [👤 Tài khoản Google] (giữ nguyên toàn bộ 15+ acc đã đăng nhập, kéo-thả, Pro/Free) và [🍪 Kho Cookie] (lưu nhiều bộ Cookie độc lập).",
-    "Hỗ trợ Xuất & Lưu full Cookie (gồm cả cookie phiên ẩn HttpOnly như SID, SAPISID, __Secure-1PSID) trực tiếp từ Mục 1 sang Mục 2 chỉ với 1 chạm, hoặc Copy JSON mang sang máy khác / GGGateway.",
-    "Trong Mục 2 (Kho Cookie): hỗ trợ lưu nhiều bộ Cookie (từ Mục 1 hoặc dán từ Chrome / Cookie-Editor / Netscape / Header), bấm '⚡ Nạp dùng' để hồi sinh phiên đăng nhập ngay không cần gõ mật khẩu hay 2FA, '📋 Copy JSON' và '🗑 Xóa'."
+    "Nâng cấp Mục 2 [🍪 TK Cookie] thành danh sách từng tài khoản riêng biệt (hiện Email + nhãn PRO/FREE + khay /u/X) y hệt Mục 1.",
+    "Bấm '📤 Đồng bộ từ Mục 1' sẽ tự động tách toàn bộ các tài khoản đã đăng nhập (15+ acc) sang Mục 2 kèm full Cookie phiên ẩn HttpOnly.",
+    "Chạm thẳng vào bất kỳ tài khoản nào ở Mục 2 để tự động bơm lại Cookie & chuyển thẳng sang đúng acc đó — linh hoạt đổi tài khoản mà không bao giờ bị hỏi lại mật khẩu hay 2FA!"
   ],
   "ota": {
     "scriptUrl": ""
   },
   "downloads": {
-    "apkUrl": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/pg-v2.1.0/PG-Executor-v2.1.0-VN.apk"
+    "apkUrl": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/pg-v2.1.1/PG-Executor-v2.1.1-VN.apk"
   }
 }
