@@ -1,16 +1,19 @@
 {
-  "version": "1.9.14",
-  "versionCode": 41,
-  "minNativeVersionCode": 41,
-  "releaseDate": "2026-12-16",
+  "version": "2.0.0",
+  "versionCode": 42,
+  "minNativeVersionCode": 42,
+  "releaseDate": "2026-12-17",
   "changelog": [
-    "Khóa cứng chống lệch authuser: quét ngầm chỉ điền vào khay đang trống ('...'), tuyệt đối không ghi đè/hạ cấp acc đã biết từ Pro xuống Free khi đứng ở acc khác.",
-    "Nâng cấp __pgReportActiveTier tự gọi refresh(true) cho acc đang mở hiện tại để luôn cập nhật đúng 100% gói Pro/Free/Ultra thật."
+    "Tích hợp Local API Gateway (chuẩn GGGateway) ngay trong PG Executor trong khi vẫn giữ nguyên 100% WebView Google AI Studio & Panel cũ!",
+    "Hỗ trợ song song 2 chuẩn OpenAI (/v1/models, /v1/chat/completions) & Gemini gốc (/v1beta/models, :generateContent, :streamGenerateContent) chạy trực tiếp trên cổng 18080 (không cần server trung gian hay 1.1.1.1).",
+    "Hỗ trợ tiền tố pg- & hậu tố mức suy luận (-minimal / -low / -medium / -high / -xhigh), tự đồng bộ danh sách model theo gói Free/Pro (Gemini 3 / 4 Carbon & Neon / Gemma).",
+    "Hỗ trợ Cho phép truy cập mạng LAN (cho PC / máy khác cùng Wi-Fi gọi ké) + API Key tùy chọn, Chế độ điều phối acc (Sticky / Xoay vòng) & Tự đổi acc khi gặp 429.",
+    "Thêm bảng theo dõi Quota hôm nay theo từng model, Lịch sử gọi gần đây, nút Nhập Cookie Google (JSON/Header/Netscape không cần mật khẩu hay 2FA) và lối tắt Bỏ qua tối ưu hóa pin."
   ],
   "ota": {
     "scriptUrl": ""
   },
   "downloads": {
-    "apkUrl": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/pg-v1.9.14/PG-Executor-v1.9.14-VN.apk"
+    "apkUrl": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/pg-v2.0.0/PG-Executor-v2.0.0-VN.apk"
   }
 }
