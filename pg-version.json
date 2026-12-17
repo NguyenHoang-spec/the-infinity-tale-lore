@@ -1,17 +1,17 @@
 {
-  "version": "2.0.1",
-  "versionCode": 43,
-  "minNativeVersionCode": 43,
+  "version": "2.0.2",
+  "versionCode": 44,
+  "minNativeVersionCode": 44,
   "releaseDate": "2026-12-17",
   "changelog": [
-    "Fix lỗi The Infinity Tale / Lord Of Games bấm 'Quét danh sách model' không ra khi dán URL có đuôi /v1: tự chuẩn hóa đường dẫn bị lặp (/v1/v1/models, /v1/v1beta/models -> /v1/models).",
-    "Thêm header Access-Control-Allow-Private-Network: true để WebView Android không chặn kết nối cục bộ tới 127.0.0.1:18080.",
-    "Thêm nút '📋 Xem & Sao chép Danh sách Model (pg-...)' + nút '🔄 Quét lại từ AI Studio' ngay trong bảng API:18080."
+    "Sửa đúng 100% mã model thật của Google AI Studio Playground (giống Catalog.kt của GGGateway): pg-gemini-4-neon, pg-gemini-4-argon, pg-gemini-4-carbon, pg-gemini-4-hydrogen, pg-gemini-3.8-flash, pg-gemini-3.6-flash, pg-gemini-3.5-flash-lite, pg-gemini-3.1-pro-preview (không còn dư '-preview' gây lỗi API Error 404!).",
+    "Tự động chuyển đổi alias cũ (gemini-4-neon-preview -> gemini-4-neon, gemini-4-carbon-preview -> gemini-4-carbon) để khỏi lỗi dù chưa chọn lại model.",
+    "Hỗ trợ thêm route /v1/models/{model}:generateContent song song /v1beta/models/."
   ],
   "ota": {
     "scriptUrl": ""
   },
   "downloads": {
-    "apkUrl": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/pg-v2.0.1/PG-Executor-v2.0.1-VN.apk"
+    "apkUrl": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/pg-v2.0.2/PG-Executor-v2.0.2-VN.apk"
   }
 }
