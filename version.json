@@ -1,14 +1,16 @@
 {
-  "version": "10.29",
-  "versionCode": 1029,
-  "releaseDate": "2026-12-14",
+  "version": "10.30",
+  "versionCode": 1030,
+  "releaseDate": "2026-12-17",
   "minNativeVersion": "10.13",
   "changelog": [
-    "Hoàn nguyên NSFW Prompt về nguyên bản trước v10.28 (giữ nguyên toàn bộ tính năng Tra Nhanh Nhân Vật, lọc ảnh chính xác v10.27 và OTA GitHub)."
+    "Mở khóa hậu tố suy luận -xhigh cho toàn bộ dòng Gemini 4 (Neon / Carbon / Argon / Hydrogen) & Gemini 3 khi bấm Quét danh sách model trên gcli.ggchan.dev và mọi Proxy.",
+    "Gửi chuẩn mức thinkingLevel: 'XHIGH' khi chọn model có đuôi -xhigh / [xhigh] ở định dạng Gemini (thay vì bị ép về HIGH như trước).",
+    "Tự chuẩn hóa Proxy URL khi bấm Quét danh sách model (bỏ đuôi /v1, /v1beta thừa để không bị lỗi /v1/v1/models)."
   ],
   "ota": {
-    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.29.zip",
-    "sizeBytes": 807697
+    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.30.zip",
+    "sizeBytes": 805765
   },
   "downloads": {
     "website": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases",
