@@ -1,15 +1,14 @@
 {
-  "version": "10.31",
-  "versionCode": 1031,
-  "releaseDate": "2026-12-18",
+  "version": "10.32",
+  "versionCode": 1032,
+  "releaseDate": "2026-12-19",
   "minNativeVersion": "10.13",
   "changelog": [
-    "Khóa luật [TIME PROTOCOL (PASSIVE & SILENT)] từ Lượt 1 trở đi: AI vẫn dùng mốc thời gian làm tham chiếu ngầm để đồng bộ ngày/đêm, ánh sáng và lịch trình Chronos, nhưng TUYỆT ĐỐI KHÔNG tự tiện khai báo thứ, ngày/tháng/năm hay giờ:phút ra văn bản truyện trừ khi nhân vật thực sự hỏi hoặc xem lịch.",
-    "Bổ sung câu khóa trực tiếp vào thẻ [HỆ THỐNG THỜI GIAN] từ lượt 2 trở đi và làm rõ trong thoughtProcess để model không lặp lại ngày tháng một cách máy móc."
+    "Hỗ trợ đầy đủ model mới Gemini Helium (gemini-helium) khi Quét danh sách model trên gcli.ggchan.dev & PG Executor: tự động mở đủ các mức suy luận -low, -medium, -high và -xhigh."
   ],
   "ota": {
-    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.31.zip",
-    "sizeBytes": 806237
+    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.32.zip",
+    "sizeBytes": 806240
   },
   "downloads": {
     "website": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases",

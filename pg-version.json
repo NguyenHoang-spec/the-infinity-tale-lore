@@ -1,16 +1,16 @@
 {
-  "version": "2.1.3",
-  "versionCode": 48,
-  "minNativeVersionCode": 48,
-  "releaseDate": "2026-12-17",
+  "version": "2.1.4",
+  "versionCode": 49,
+  "minNativeVersionCode": 49,
+  "releaseDate": "2026-12-19",
   "changelog": [
-    "Thêm nút '🧼 Xóa Cache & Cookie (Sửa lỗi Google / ĐN lại)' ngay trong Mục 1 (và trong ⚙️ Tùy chọn nâng cao): xóa sạch hoàn toàn CookieManager + WebStorage + Cache + History rồi đợi flush xong mới mở lại trang đăng nhập Google sạch.",
-    "Giữ nguyên danh sách hàng tài khoản, Kho Cookie (Mục 2) và cấu hình Local API khi xóa Cache & Cookie để bạn đăng nhập lại nhanh, hết hẳn màn hình lỗi 'vấn đề với cài đặt cookie của bạn'."
+    "Thêm model mới nhất Gemini Helium (pg-gemini-helium) vào danh mục mặc định (dùng được cho cả tài khoản Free & Pro), hỗ trợ đủ 5 mức suy luận -minimal / -low / -medium / -high / -xhigh.",
+    "Tự động chuẩn hóa alias nếu client gọi nhầm tên cũ (gemini-4-helium / gemini-helium-preview -> gemini-helium)."
   ],
   "ota": {
     "scriptUrl": ""
   },
   "downloads": {
-    "apkUrl": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/pg-v2.1.3/PG-Executor-v2.1.3-VN.apk"
+    "apkUrl": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/pg-v2.1.4/PG-Executor-v2.1.4-VN.apk"
   }
 }
