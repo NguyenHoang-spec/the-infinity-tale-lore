@@ -1,16 +1,15 @@
 {
-  "version": "10.30",
-  "versionCode": 1030,
-  "releaseDate": "2026-12-17",
+  "version": "10.31",
+  "versionCode": 1031,
+  "releaseDate": "2026-12-18",
   "minNativeVersion": "10.13",
   "changelog": [
-    "Mở khóa hậu tố suy luận -xhigh cho toàn bộ dòng Gemini 4 (Neon / Carbon / Argon / Hydrogen) & Gemini 3 khi bấm Quét danh sách model trên gcli.ggchan.dev và mọi Proxy.",
-    "Gửi chuẩn mức thinkingLevel: 'XHIGH' khi chọn model có đuôi -xhigh / [xhigh] ở định dạng Gemini (thay vì bị ép về HIGH như trước).",
-    "Tự chuẩn hóa Proxy URL khi bấm Quét danh sách model (bỏ đuôi /v1, /v1beta thừa để không bị lỗi /v1/v1/models)."
+    "Khóa luật [TIME PROTOCOL (PASSIVE & SILENT)] từ Lượt 1 trở đi: AI vẫn dùng mốc thời gian làm tham chiếu ngầm để đồng bộ ngày/đêm, ánh sáng và lịch trình Chronos, nhưng TUYỆT ĐỐI KHÔNG tự tiện khai báo thứ, ngày/tháng/năm hay giờ:phút ra văn bản truyện trừ khi nhân vật thực sự hỏi hoặc xem lịch.",
+    "Bổ sung câu khóa trực tiếp vào thẻ [HỆ THỐNG THỜI GIAN] từ lượt 2 trở đi và làm rõ trong thoughtProcess để model không lặp lại ngày tháng một cách máy móc."
   ],
   "ota": {
-    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.30.zip",
-    "sizeBytes": 805765
+    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.31.zip",
+    "sizeBytes": 806237
   },
   "downloads": {
     "website": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases",
