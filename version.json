@@ -1,16 +1,16 @@
 {
-  "version": "10.33",
-  "versionCode": 1033,
+  "version": "10.34",
+  "versionCode": 1034,
   "releaseDate": "2026-12-19",
   "minNativeVersion": "10.13",
   "changelog": [
-    "Nâng cấp nhịp độ vĩ mô (Macro-Pacing): khi cảnh hiện tại đã xong ý chính hoặc đang trong giai đoạn chờ đợi/nhàn rỗi, AI chủ động tua gọn qua quãng thời gian trống (nhiều giờ, nửa ngày hoặc sang ngày kế tiếp) thay vì nhích từng vài phút một.",
-    "Ưu tiên nuôi các tuyến sự kiện lâu dài nhiều ngày/nhiều chặng (âm mưu, phe phái, manh mối nối tiếp, đếm ngược đại cục) trong World Director (hạ ngưỡng score từ 8 xuống 6) thay vì spam địch lẻ.",
-    "Chỉnh lại chế độ Dài / Cực Dài, nút [TIẾP TỤC] và Chronos để mở rộng dung lượng bằng tiến độ thực chất và cộng đúng bước nhảy giờ/ngày khi tua thời gian (không kèm ví dụ cụ thể trong prompt)."
+    "Ra mắt lõi LorePack V9 (Int8 Binary + Zero-OOM Streaming Import): nạp từng lô 500 chunk trực tiếp từ stream .gz / .ndjson mà KHÔNG cần JSON.parse() cả file vào RAM — hết sạch lỗi văng WebView khi nạp siêu file trăm MB / hàng trăm nghìn chunk.",
+    "Lượng tử hóa vector sang Int8Array (1 byte/chiều thay vì 8 byte): nhẹ hơn 8x cả RAM lẫn dung lượng IndexedDB, giữ độ chính xác cosine ~98.5–99.5% và tự động áp dụng khi nạp cả các file V8 cũ.",
+    "Tương thích ngược 100% với mọi bộ LorePack V8 và file save cũ; hỗ trợ chọn file .json, .gz, .ndjson, .v9 khi nạp thủ công và hiển thị tiến độ nạp trực tiếp theo từng chunk khi tải từ Kho Lore Online."
   ],
   "ota": {
-    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.33.zip",
-    "sizeBytes": 806103
+    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.34.zip",
+    "sizeBytes": 807314
   },
   "downloads": {
     "website": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases",
