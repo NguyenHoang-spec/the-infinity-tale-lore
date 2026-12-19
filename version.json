@@ -1,15 +1,15 @@
 {
-  "version": "10.37",
-  "versionCode": 1037,
+  "version": "10.38",
+  "versionCode": 1038,
   "releaseDate": "2026-12-20",
   "minNativeVersion": "10.13",
   "changelog": [
-    "Nâng cấp Phản ứng vĩ mô của thế giới (World Reaction) trong bối cảnh Đời thực / Hiện đại / Đô thị / Lịch sử: bắt buộc AI ưu tiên các tổ chức, cơ quan, doanh nghiệp, báo chí và nhân vật CÓ THẬT từ LorePack/RAG, Wiki Live và lịch sử thực tế thay vì tự bịa tên vô danh.",
-    "Mở rộng ống kính cho cả Storyteller và World Director: khi hành động/thương vụ của người chơi có tầm ảnh hưởng, AI phải thể hiện phản ứng dây chuyền từ dư luận, truyền thông, đối thủ, giới chức và tổ chức thật đúng thời kỳ & quốc gia (giữ nguyên quy tắc Hiệu ứng Cánh bướm)."
+    "Nâng cấp Unified Steward & Treasurer AI (gộp sẵn chỉ số giao diện + tiền tệ): chạy nền ngay sau Chronos để nhận chính xác số phút/ngày vừa trôi qua và tóm tắt tài sản/công việc.",
+    "Thêm cơ chế Dòng tiền định kỳ (Passive Income / Burn Rate): khi thời gian trong game trôi từ 1 ngày trở lên và người chơi có nguồn thu/chi định kỳ (kinh doanh, bán phần mềm, cổ phần, lương, chi phí vận hành...), AI tự động ước tính hợp lý phần (doanh thu - chi phí) và cập nhật thẳng vào currency + currencyDelta."
   ],
   "ota": {
-    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.37.zip",
-    "sizeBytes": 812261
+    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.38.zip",
+    "sizeBytes": 812683
   },
   "downloads": {
     "website": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases",
