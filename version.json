@@ -1,14 +1,16 @@
 {
-  "version": "10.32",
-  "versionCode": 1032,
+  "version": "10.33",
+  "versionCode": 1033,
   "releaseDate": "2026-12-19",
   "minNativeVersion": "10.13",
   "changelog": [
-    "Hỗ trợ đầy đủ model mới Gemini Helium (gemini-helium) khi Quét danh sách model trên gcli.ggchan.dev & PG Executor: tự động mở đủ các mức suy luận -low, -medium, -high và -xhigh."
+    "Nâng cấp nhịp độ vĩ mô (Macro-Pacing): khi cảnh hiện tại đã xong ý chính hoặc đang trong giai đoạn chờ đợi/nhàn rỗi, AI chủ động tua gọn qua quãng thời gian trống (nhiều giờ, nửa ngày hoặc sang ngày kế tiếp) thay vì nhích từng vài phút một.",
+    "Ưu tiên nuôi các tuyến sự kiện lâu dài nhiều ngày/nhiều chặng (âm mưu, phe phái, manh mối nối tiếp, đếm ngược đại cục) trong World Director (hạ ngưỡng score từ 8 xuống 6) thay vì spam địch lẻ.",
+    "Chỉnh lại chế độ Dài / Cực Dài, nút [TIẾP TỤC] và Chronos để mở rộng dung lượng bằng tiến độ thực chất và cộng đúng bước nhảy giờ/ngày khi tua thời gian (không kèm ví dụ cụ thể trong prompt)."
   ],
   "ota": {
-    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.32.zip",
-    "sizeBytes": 806240
+    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.33.zip",
+    "sizeBytes": 806103
   },
   "downloads": {
     "website": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases",
