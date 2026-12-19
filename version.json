@@ -1,16 +1,16 @@
 {
-  "version": "10.34",
-  "versionCode": 1034,
+  "version": "10.35",
+  "versionCode": 1035,
   "releaseDate": "2026-12-19",
   "minNativeVersion": "10.13",
   "changelog": [
-    "Ra mắt lõi LorePack V9 (Int8 Binary + Zero-OOM Streaming Import): nạp từng lô 500 chunk trực tiếp từ stream .gz / .ndjson mà KHÔNG cần JSON.parse() cả file vào RAM — hết sạch lỗi văng WebView khi nạp siêu file trăm MB / hàng trăm nghìn chunk.",
-    "Lượng tử hóa vector sang Int8Array (1 byte/chiều thay vì 8 byte): nhẹ hơn 8x cả RAM lẫn dung lượng IndexedDB, giữ độ chính xác cosine ~98.5–99.5% và tự động áp dụng khi nạp cả các file V8 cũ.",
-    "Tương thích ngược 100% với mọi bộ LorePack V8 và file save cũ; hỗ trợ chọn file .json, .gz, .ndjson, .v9 khi nạp thủ công và hiển thị tiến độ nạp trực tiếp theo từng chunk khi tải từ Kho Lore Online."
+    "Thêm tính năng 🌍 Wiki Live (Wikipedia Realtime) trong Cấu hình game của từng file save: công tắc Bật/Tắt riêng theo từng save (mặc định Tắt để tiết kiệm lượt mạng khi chơi bối cảnh giả tưởng).",
+    "Thêm popup Wiki Live chuyên biệt kèm ô 'Tra thử 1 tên bất kỳ' để người chơi tự kiểm tra ngay kết nối Wikipedia (ưu tiên tiếng Việt, tự dự phòng tiếng Anh), hiển thị badge VI/EN, tốc độ ms, cache, đoạn trích ngắn và link mở bài viết.",
+    "Tự động lấy ngữ cảnh Wikipedia gọn nhẹ (tháng/năm hiện tại & tối đa 2 tên riêng trong prompt) khi Wiki Live đang bật; tích hợp cache cục bộ + timeout chặt 1.8s và tự loại bỏ khỏi lịch sử các lượt cũ để không tốn token."
   ],
   "ota": {
-    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.34.zip",
-    "sizeBytes": 807314
+    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.35.zip",
+    "sizeBytes": 811275
   },
   "downloads": {
     "website": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases",
