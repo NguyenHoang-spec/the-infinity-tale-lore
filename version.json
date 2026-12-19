@@ -1,16 +1,15 @@
 {
-  "version": "10.35",
-  "versionCode": 1035,
+  "version": "10.36",
+  "versionCode": 1036,
   "releaseDate": "2026-12-19",
   "minNativeVersion": "10.13",
   "changelog": [
-    "Thêm tính năng 🌍 Wiki Live (Wikipedia Realtime) trong Cấu hình game của từng file save: công tắc Bật/Tắt riêng theo từng save (mặc định Tắt để tiết kiệm lượt mạng khi chơi bối cảnh giả tưởng).",
-    "Thêm popup Wiki Live chuyên biệt kèm ô 'Tra thử 1 tên bất kỳ' để người chơi tự kiểm tra ngay kết nối Wikipedia (ưu tiên tiếng Việt, tự dự phòng tiếng Anh), hiển thị badge VI/EN, tốc độ ms, cache, đoạn trích ngắn và link mở bài viết.",
-    "Tự động lấy ngữ cảnh Wikipedia gọn nhẹ (tháng/năm hiện tại & tối đa 2 tên riêng trong prompt) khi Wiki Live đang bật; tích hợp cache cục bộ + timeout chặt 1.8s và tự loại bỏ khỏi lịch sử các lượt cũ để không tốn token."
+    "Nâng cấp Wiki Live với quy tắc Hiệu ứng Cánh bướm: dữ liệu Wikipedia chỉ được dùng làm nền thế giới gốc trước khi người chơi can thiệp.",
+    "Nếu diễn biến các lượt chơi trước hoặc RAG Facts trong save đã làm thay đổi sự kiện, số phận nhân vật hay kết cục so với ngoài đời, AI tuyệt đối ưu tiên dòng thời gian của file save và không ép câu chuyện quay về lịch sử gốc."
   ],
   "ota": {
-    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.35.zip",
-    "sizeBytes": 811275
+    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.36.zip",
+    "sizeBytes": 811494
   },
   "downloads": {
     "website": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases",
