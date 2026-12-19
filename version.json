@@ -1,15 +1,15 @@
 {
-  "version": "10.36",
-  "versionCode": 1036,
-  "releaseDate": "2026-12-19",
+  "version": "10.37",
+  "versionCode": 1037,
+  "releaseDate": "2026-12-20",
   "minNativeVersion": "10.13",
   "changelog": [
-    "Nâng cấp Wiki Live với quy tắc Hiệu ứng Cánh bướm: dữ liệu Wikipedia chỉ được dùng làm nền thế giới gốc trước khi người chơi can thiệp.",
-    "Nếu diễn biến các lượt chơi trước hoặc RAG Facts trong save đã làm thay đổi sự kiện, số phận nhân vật hay kết cục so với ngoài đời, AI tuyệt đối ưu tiên dòng thời gian của file save và không ép câu chuyện quay về lịch sử gốc."
+    "Nâng cấp Phản ứng vĩ mô của thế giới (World Reaction) trong bối cảnh Đời thực / Hiện đại / Đô thị / Lịch sử: bắt buộc AI ưu tiên các tổ chức, cơ quan, doanh nghiệp, báo chí và nhân vật CÓ THẬT từ LorePack/RAG, Wiki Live và lịch sử thực tế thay vì tự bịa tên vô danh.",
+    "Mở rộng ống kính cho cả Storyteller và World Director: khi hành động/thương vụ của người chơi có tầm ảnh hưởng, AI phải thể hiện phản ứng dây chuyền từ dư luận, truyền thông, đối thủ, giới chức và tổ chức thật đúng thời kỳ & quốc gia (giữ nguyên quy tắc Hiệu ứng Cánh bướm)."
   ],
   "ota": {
-    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.36.zip",
-    "sizeBytes": 811494
+    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.37.zip",
+    "sizeBytes": 812261
   },
   "downloads": {
     "website": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases",
