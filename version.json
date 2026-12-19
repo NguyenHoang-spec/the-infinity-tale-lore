@@ -1,15 +1,16 @@
 {
-  "version": "10.38",
-  "versionCode": 1038,
+  "version": "10.39",
+  "versionCode": 1039,
   "releaseDate": "2026-12-20",
   "minNativeVersion": "10.13",
   "changelog": [
-    "Nâng cấp Unified Steward & Treasurer AI (gộp sẵn chỉ số giao diện + tiền tệ): chạy nền ngay sau Chronos để nhận chính xác số phút/ngày vừa trôi qua và tóm tắt tài sản/công việc.",
-    "Thêm cơ chế Dòng tiền định kỳ (Passive Income / Burn Rate): khi thời gian trong game trôi từ 1 ngày trở lên và người chơi có nguồn thu/chi định kỳ (kinh doanh, bán phần mềm, cổ phần, lương, chi phí vận hành...), AI tự động ước tính hợp lý phần (doanh thu - chi phí) và cập nhật thẳng vào currency + currencyDelta."
+    "Nâng cấp AI Tiền tệ thông minh & Đa tiền tệ: tự động đồng bộ tức thì (reconcile) khi người chơi kiểm tra ví/tài khoản ngân hàng hoặc chốt doanh thu; hiển thị nhiều loại tiền/tài khoản cùng lúc thành từng dòng rõ ràng trên thanh Tài Sản (không còn bị cắt chữ).",
+    "Thêm nút '↻ Quét lại' ngay trên khung Tài Sản để quét nhanh các lượt gần nhất, đồng bộ lại tiền tệ/tài khoản, dọn chỉ số lạc bối cảnh và hành trang ngay lập tức cho save cũ.",
+    "Fix lỗi bối cảnh Đời thực/Hiện đại bị sinh chỉ số siêu nhiên (Nội lực/Linh lực/Mana) và chặn nhét đồ nội thất cố định trong phòng (rèm cửa, ấm đun nước, cốc chén, PC để bàn...) vào Hành Trang."
   ],
   "ota": {
-    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.38.zip",
-    "sizeBytes": 812683
+    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.39.zip",
+    "sizeBytes": 813757
   },
   "downloads": {
     "website": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases",
