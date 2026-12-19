@@ -1,7 +1,24 @@
 {
-  "catalogVersion": "8.8",
-  "updatedAt": "2026-12-16",
+  "catalogVersion": "9.0",
+  "updatedAt": "2026-12-19",
   "packs": [
+    {
+      "id": "doithuc-hiendai-global-v9",
+      "name": "SIÊU LORE ĐỜI THỰC HIỆN ĐẠI — GLOBAL-FIRST (1990–2026 • 49.268 Chunk • V9 Int8 1536d)",
+      "version": "9.0",
+      "description": "Gói Đời Thực Hiện Đại đầu tiên chuẩn V9 Int8 Streaming (141 MB raw / nén .gz chỉ 49.4 MB — nhẹ hơn 8x RAM so với V8 >615 MB!): 20.000 Sự Kiện (15.500 Quốc Tế + 4.500 VN), 20.972 Nhân Vật (17.000 Quốc Tế + 3.972 VN), 8.000 Địa Danh/Tập Đoàn/Đại Học toàn cầu & 296 Bối Cảnh Thời Đại (1990–2026 × 8 khu vực), kèm 320 Thẻ Nhân Vật & 37 Arc Timeline. Cần The Infinity Tale v10.34+.",
+      "changelog": [
+        "Ra mắt chuẩn V9 Int8 Binary + Streaming Import (v9.0): 49.268 chunk Hybrid 1536d (Wikipedia EN + VI chính thức, Global-First ~79% Quốc Tế / ~21% VN)",
+        "Tải 1 file duy nhất 49.4 MB (.v9.ndjson.gz), nạp thẳng vào Redmi Turbo 3 không bao giờ văng RAM (Zero-OOM)!"
+      ],
+      "packType": "lore",
+      "vectorDim": 1536,
+      "chunkCount": 49268,
+      "cardCount": 320,
+      "sizeBytes": 51761650,
+      "downloadUrl": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/v9.0/DoiThuc_HienDai_Global_50K_V9_1536d.v9.ndjson.gz",
+      "updatedAt": "2026-12-19"
+    },
     {
       "id": "cuuchau-tongvo-v8",
       "name": "SIÊU VŨ TRỤ CỬU CHÂU TỔNG VÕ — ALL KIẾM HIỆP GÓI B (313MB Raw • Full 13 Đại Tác + 190 Ngoại Hình NV • 89 Mỹ Nhân) — ULTRA V8 1536d",
