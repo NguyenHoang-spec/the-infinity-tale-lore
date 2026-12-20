@@ -1,16 +1,14 @@
 {
-  "version": "10.42",
-  "versionCode": 1042,
+  "version": "10.43",
+  "versionCode": 1043,
   "releaseDate": "2026-12-20",
   "minNativeVersion": "10.13",
   "changelog": [
-    "Ra mắt giao diện ✨ Liquid Glass (Crystal iOS 26) sử dụng bộ máy khúc xạ SVG pixel-exact (nikdelvin/liquid-glass): bẻ cong vát mép (bevel refraction) + tán sắc RGB nhẹ + nhún dẻo đàn hồi, kèm công tắc chuyển đổi tức thì giữa Liquid Glass và Cổ Điển trong mục Giao Diện.",
-    "Đồng bộ Liquid Glass toàn app: Top Bar nổi, nút Hoàn Tác/Tiếp Tục/Gửi/ô nhập không còn hộp xám đục, Sidebar/Chỉ Số/Tài Sản/Hành Trang/Lõi Ký Ức, màn hình chính, Kiến Tạo Nhân Vật & Thế Giới, Thư Viện Thiên Mệnh, Wiki, Wiki RAG, Bộ Não AI Cục Bộ và Lò Train Lore (làm trong modal, bỏ 3 lớp tối chồng nhau).",
-    "Nâng cấp toàn bộ icon sang kiểu kính trong khắc nổi (sculpted clear glass, bỏ hoàn toàn quầng neon) và gỡ lỗi thanh phân trang TRANG X/Y đè lên chữ truyện."
+    "Khôi phục hoàn toàn giao diện Cổ Điển (gỡ bỏ giao diện Liquid Glass & bộ lọc SVG để tối ưu độ mượt và hiển thị trên Android)."
   ],
   "ota": {
-    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.42.zip",
-    "sizeBytes": 820195
+    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.43.zip",
+    "sizeBytes": 814804
   },
   "downloads": {
     "website": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases",
