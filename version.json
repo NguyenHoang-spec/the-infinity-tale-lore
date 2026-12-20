@@ -1,15 +1,15 @@
 {
-  "version": "10.40",
-  "versionCode": 1040,
+  "version": "10.41",
+  "versionCode": 1041,
   "releaseDate": "2026-12-20",
   "minNativeVersion": "10.13",
   "changelog": [
-    "Fix triệt để lỗi phải bấm 'Quét lại' mới cộng tiền mỗi lượt: gỡ bỏ khóa cứng 1 ngày (chặn Steward khi lượt chỉ trôi vài giờ), chuyển sang tự động tính dòng tiền kinh doanh tỷ lệ thuận ngay khi thời gian trôi từ 1 giờ trở lên hoặc có nhắc tới đơn hàng/doanh thu.",
-    "Truyền trực tiếp ngữ cảnh 2 lượt gần nhất (ngoài summary) vào Steward AI sau mỗi lượt chơi để AI luôn nhận diện ngay phần mềm/công ty/tài khoản vừa mở mà không cần đợi tóm tắt hay bấm Quét lại."
+    "Gỡ mâu thuẫn khóa ngược ở cuối prompt Steward AI (mục 'Chống bịa đặt' cũ từng đè lên mục dòng tiền ngầm): giờ tự động cộng/trừ doanh thu kinh doanh ngầm ngay khi thời gian trôi >= 30 phút in-game kể cả khi đoạn truyện lượt đó hoàn toàn không nhắc tới tiền.",
+    "Bổ sung luật Chống lặp góc nhìn & Luân phiên đa tầng xã hội cho cả Storyteller và World Director: tránh xoay đi xoay lại mãi 1–2 nhân vật hay 1–2 tổ chức cố định, chủ động mở rộng phản ứng sang người dùng đại chúng, cộng đồng, báo chí, đối thủ ở nhiều khu vực/quốc gia, nhà đầu tư và cơ quan quản lý có thật."
   ],
   "ota": {
-    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.40.zip",
-    "sizeBytes": 814029
+    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.41.zip",
+    "sizeBytes": 814352
   },
   "downloads": {
     "website": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases",
