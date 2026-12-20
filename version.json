@@ -1,15 +1,16 @@
 {
-  "version": "10.41",
-  "versionCode": 1041,
+  "version": "10.42",
+  "versionCode": 1042,
   "releaseDate": "2026-12-20",
   "minNativeVersion": "10.13",
   "changelog": [
-    "Gỡ mâu thuẫn khóa ngược ở cuối prompt Steward AI (mục 'Chống bịa đặt' cũ từng đè lên mục dòng tiền ngầm): giờ tự động cộng/trừ doanh thu kinh doanh ngầm ngay khi thời gian trôi >= 30 phút in-game kể cả khi đoạn truyện lượt đó hoàn toàn không nhắc tới tiền.",
-    "Bổ sung luật Chống lặp góc nhìn & Luân phiên đa tầng xã hội cho cả Storyteller và World Director: tránh xoay đi xoay lại mãi 1–2 nhân vật hay 1–2 tổ chức cố định, chủ động mở rộng phản ứng sang người dùng đại chúng, cộng đồng, báo chí, đối thủ ở nhiều khu vực/quốc gia, nhà đầu tư và cơ quan quản lý có thật."
+    "Ra mắt giao diện ✨ Liquid Glass (Crystal iOS 26) sử dụng bộ máy khúc xạ SVG pixel-exact (nikdelvin/liquid-glass): bẻ cong vát mép (bevel refraction) + tán sắc RGB nhẹ + nhún dẻo đàn hồi, kèm công tắc chuyển đổi tức thì giữa Liquid Glass và Cổ Điển trong mục Giao Diện.",
+    "Đồng bộ Liquid Glass toàn app: Top Bar nổi, nút Hoàn Tác/Tiếp Tục/Gửi/ô nhập không còn hộp xám đục, Sidebar/Chỉ Số/Tài Sản/Hành Trang/Lõi Ký Ức, màn hình chính, Kiến Tạo Nhân Vật & Thế Giới, Thư Viện Thiên Mệnh, Wiki, Wiki RAG, Bộ Não AI Cục Bộ và Lò Train Lore (làm trong modal, bỏ 3 lớp tối chồng nhau).",
+    "Nâng cấp toàn bộ icon sang kiểu kính trong khắc nổi (sculpted clear glass, bỏ hoàn toàn quầng neon) và gỡ lỗi thanh phân trang TRANG X/Y đè lên chữ truyện."
   ],
   "ota": {
-    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.41.zip",
-    "sizeBytes": 814352
+    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.42.zip",
+    "sizeBytes": 820195
   },
   "downloads": {
     "website": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases",
