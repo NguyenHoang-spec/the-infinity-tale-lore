@@ -1,16 +1,16 @@
 {
-  "version": "10.49",
-  "versionCode": 1049,
+  "version": "10.50",
+  "versionCode": 1050,
   "releaseDate": "2026-12-25",
   "minNativeVersion": "10.13",
   "changelog": [
-    "Fix triệt để lỗi P0 rò rỉ lời tự thoại JSON/Thinking (đặc biệt trên Neon Xhigh) và lỗi 'Hệ thống gặp lỗi khi xử lý': tự lọc thought parts khi stream, bóc khối JSON hợp lệ dù có text rác phía trước, chặn không cho rác rơi ra màn hình truyện và tự động Retry (giảm temperature xuống 1.1 ở lần thử lại).",
-    "Phá vòng lặp copy-paste mở đầu & kết lượt cho cả save dài: tự động quét đoạn mở/kết của 3 lượt gần nhất và cấm AI tái sử dụng mô-típ vừa dùng.",
-    "Thêm luật cứng Chống 'Thế giới đọc suy nghĩ & trùng hợp chiều ý': suy nghĩ nội tâm hoặc trao đổi kín chưa công bố thì thế giới và NPC bên ngoài tuyệt đối không thể biết hay trùng hợp đề xuất đúng ý ngay sau đó."
+    "Fix kẹt Proxy/GCLI ('Đang chạy 0 | Xong 1' nhưng app treo ở Thiên Đạo Diễn Sinh) mà không cắt oan lúc AI nghĩ sâu: tự đóng luồng stream ngay khi nhận tín hiệu finishReason từ máy chủ để không chờ EOF Keep-Alive.",
+    "Thêm hàng đợi ưu tiên 2 làn ở tầng gọi Proxy: Storyteller và Chronos → Steward luôn đi trước; các tác vụ nền (RAG Facts, Wiki, Tóm tắt) tự động chạy nối đuôi sau đó (tối đa 1 luồng nền) để không bao giờ tranh socket với lượt chơi chính.",
+    "Thêm nút chủ động 'Hủy chờ' (hiện sau 45 giây) kèm AbortSignal sạch để thoát nhanh và xóa lượt dở nếu Proxy rớt mạng ngầm."
   ],
   "ota": {
-    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.49.zip",
-    "sizeBytes": 821811
+    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.50.zip",
+    "sizeBytes": 822751
   },
   "downloads": {
     "website": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases",
