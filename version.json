@@ -1,16 +1,15 @@
 {
-  "version": "10.46",
-  "versionCode": 1046,
-  "releaseDate": "2026-12-23",
+  "version": "10.47",
+  "versionCode": 1047,
+  "releaseDate": "2026-12-25",
   "minNativeVersion": "10.13",
   "changelog": [
-    "Chống đặt tên NPC rập khuôn AI: chặn nhóm tên/họ quá mòn kiểu AI và yêu cầu mọi NPC mới có vai trò đều phải có Họ + Tên đầy đủ tự nhiên, đa dạng dòng họ, khớp đúng quốc gia, vùng miền, thế hệ và tầng lớp của bối cảnh.",
-    "Nâng cấp Steward AI lên ThinkingLevel.MEDIUM và bổ sung Sổ nguồn thu/chi đang chạy (cashflowStreams): tự động tách riêng từng phân khúc giá/dòng tiền (đại chúng / cao cấp / định kỳ), tự suy luận tốc độ giao dịch khác nhau theo đúng diễn biến thị trường, uy tín và quãng thời gian đã trôi.",
-    "Chống làm tròn số tiền giả tạo bằng hạch toán công thức thực tế + khấu trừ phí cổng thanh toán/thuế/chi phí lẻ và bộ tính toán JS dự phòng khi thời gian trôi >= 30 phút, giúp số dư nhảy lẻ tự nhiên và chuẩn xác qua từng lượt."
+    "Fix lỗi vòng lặp cập nhật OTA từ v10.46 và trả thanh Top Bar + đồng hồ Chronos về bản gốc ổn định trên điện thoại.",
+    "Giữ nguyên bộ tự động tách lời thoại ra dòng riêng và ngắt đoạn mỗi 2 câu trong NarrativeDisplay (áp dụng cho cả lượt cũ đã lưu)."
   ],
   "ota": {
-    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.46.zip",
-    "sizeBytes": 816977
+    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.47.zip",
+    "sizeBytes": 817558
   },
   "downloads": {
     "website": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases",
