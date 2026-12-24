@@ -1,15 +1,14 @@
 {
-  "version": "10.47",
-  "versionCode": 1047,
+  "version": "10.48",
+  "versionCode": 1048,
   "releaseDate": "2026-12-25",
   "minNativeVersion": "10.13",
   "changelog": [
-    "Fix lỗi vòng lặp cập nhật OTA từ v10.46 và trả thanh Top Bar + đồng hồ Chronos về bản gốc ổn định trên điện thoại.",
-    "Giữ nguyên bộ tự động tách lời thoại ra dòng riêng và ngắt đoạn mỗi 2 câu trong NarrativeDisplay (áp dụng cho cả lượt cũ đã lưu)."
+    "Fix lỗi nút Xuất Save không phản hồi trên app Android (WebView chặn tải blob): bổ sung Popup Xuất Save hỗ trợ Bản nhẹ (bỏ ảnh/vector nặng), tạo link tải nhanh qua Chrome, Share Sheet và Sao chép JSON."
   ],
   "ota": {
-    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.47.zip",
-    "sizeBytes": 817558
+    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.48.zip",
+    "sizeBytes": 820175
   },
   "downloads": {
     "website": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases",
