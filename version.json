@@ -1,15 +1,15 @@
 {
-  "version": "10.51",
-  "versionCode": 1051,
+  "version": "10.52",
+  "versionCode": 1052,
   "releaseDate": "2026-12-25",
   "minNativeVersion": "10.13",
   "changelog": [
-    "Siết chặt bộ lọc chống rò rỉ Thinking/JSON trên Neon Xhigh: bỏ lỗi biên từ regex (trước đó lọt chữ 'markdown fences' số nhiều), bổ sung nhận diện toàn bộ câu tự thoại stream/thought/system prompt và thêm chốt kiểm tra dấu tiếng Việt để chặn rác tiếng Anh tuyệt đối.",
-    "Làm dịu dòng nhắc định dạng JSON ở cuối System Prompt (giảm hiện tượng Neon Xhigh hoảng loạn tự kiểm lỗi ngoài JSON) và hạ temperature khi tự Retry xuống 1.0 (lượt đầu vẫn giữ nguyên 1.4)."
+    "Bịt nốt đường lọt cuối cùng của rác tự thoại Thinking/JSON trên Neon Xhigh: kiểm tra isLeakedMetaOrBrokenOutput ngay cả khi AI gói câu rác vào bên trong trường 'narrative' của một JSON hợp lệ (do responseSchema), nếu dính rác là rethrow ép Retry ngay ở temperature 1.0 (lượt đầu vẫn giữ 1.4).",
+    "Bổ sung nhận diện các cụm mới: 'noextra', 'raw control token', 'haven't output yet'."
   ],
   "ota": {
-    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.51.zip",
-    "sizeBytes": 823018
+    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.52.zip",
+    "sizeBytes": 823168
   },
   "downloads": {
     "website": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases",
