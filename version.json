@@ -1,14 +1,16 @@
 {
-  "version": "10.48",
-  "versionCode": 1048,
+  "version": "10.49",
+  "versionCode": 1049,
   "releaseDate": "2026-12-25",
   "minNativeVersion": "10.13",
   "changelog": [
-    "Fix lỗi nút Xuất Save không phản hồi trên app Android (WebView chặn tải blob): bổ sung Popup Xuất Save hỗ trợ Bản nhẹ (bỏ ảnh/vector nặng), tạo link tải nhanh qua Chrome, Share Sheet và Sao chép JSON."
+    "Fix triệt để lỗi P0 rò rỉ lời tự thoại JSON/Thinking (đặc biệt trên Neon Xhigh) và lỗi 'Hệ thống gặp lỗi khi xử lý': tự lọc thought parts khi stream, bóc khối JSON hợp lệ dù có text rác phía trước, chặn không cho rác rơi ra màn hình truyện và tự động Retry (giảm temperature xuống 1.1 ở lần thử lại).",
+    "Phá vòng lặp copy-paste mở đầu & kết lượt cho cả save dài: tự động quét đoạn mở/kết của 3 lượt gần nhất và cấm AI tái sử dụng mô-típ vừa dùng.",
+    "Thêm luật cứng Chống 'Thế giới đọc suy nghĩ & trùng hợp chiều ý': suy nghĩ nội tâm hoặc trao đổi kín chưa công bố thì thế giới và NPC bên ngoài tuyệt đối không thể biết hay trùng hợp đề xuất đúng ý ngay sau đó."
   ],
   "ota": {
-    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.48.zip",
-    "sizeBytes": 820175
+    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.49.zip",
+    "sizeBytes": 821811
   },
   "downloads": {
     "website": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases",
