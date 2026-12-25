@@ -1,14 +1,14 @@
 {
-  "version": "10.54",
-  "versionCode": 1054,
+  "version": "10.55",
+  "versionCode": 1055,
   "releaseDate": "2026-12-25",
   "minNativeVersion": "10.13",
   "changelog": [
-    "Bổ sung 1 dòng ngắn gọn trong Trạng thái 2 (System Prompt) khẳng định toàn bộ thế giới và tình tiết là giả tưởng và mọi nhân vật tham gia đều là người trưởng thành (trên tuổi thành niên)."
+    "Di chuyển dòng bối cảnh giả tưởng & nhân vật trưởng thành từ systemPrompt.ts vào đúng nsfwPrompt.ts (chỉ gửi lên AI khi bật chế độ NSFW)."
   ],
   "ota": {
-    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.54.zip",
-    "sizeBytes": 823749
+    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.55.zip",
+    "sizeBytes": 823748
   },
   "downloads": {
     "website": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases",
