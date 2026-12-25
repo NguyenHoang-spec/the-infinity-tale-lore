@@ -1,16 +1,16 @@
 {
-  "version": "2.1.4",
-  "versionCode": 49,
-  "minNativeVersionCode": 49,
-  "releaseDate": "2026-12-19",
+  "version": "2.1.6",
+  "versionCode": 51,
+  "minNativeVersionCode": 51,
+  "releaseDate": "2026-12-25",
   "changelog": [
-    "Thêm model mới nhất Gemini Helium (pg-gemini-helium) vào danh mục mặc định (dùng được cho cả tài khoản Free & Pro), hỗ trợ đủ 5 mức suy luận -minimal / -low / -medium / -high / -xhigh.",
-    "Tự động chuẩn hóa alias nếu client gọi nhầm tên cũ (gemini-4-helium / gemini-helium-preview -> gemini-helium)."
+    "Hỗ trợ Hyper Island trên HyperOS 4 (Android 16 Live Updates + Focus Notification) kèm avatar tròn của app PG Executor.",
+    "Thu gọn nhãn trên viên thuốc Hyper Island thành dạng siêu gọn 'Chạy/Xong' (vd: 1/25) để ôm sát nốt ruồi camera, không còn khoảng đen thừa; chạm vào đảo để xem đầy đủ thông tin GCLI."
   ],
   "ota": {
     "scriptUrl": ""
   },
   "downloads": {
-    "apkUrl": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/pg-v2.1.4/PG-Executor-v2.1.4-VN.apk"
+    "apkUrl": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/pg-v2.1.6/PG-Executor-v2.1.6-VN.apk"
   }
 }
