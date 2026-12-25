@@ -1,5 +1,5 @@
 {
-  "catalogVersion": "9.1",
+  "catalogVersion": "9.2",
   "updatedAt": "2026-12-25",
   "packs": [
     {
@@ -23,6 +23,28 @@
         "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/v9.1/DoiThuc_HienDai_Global_150K_V9_1536d.v9.ndjson.gz.part2",
         "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/v9.1/DoiThuc_HienDai_Global_150K_V9_1536d.v9.ndjson.gz.part3",
         "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/v9.1/DoiThuc_HienDai_Global_150K_V9_1536d.v9.ndjson.gz.part4"
+      ],
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "id": "marvel-multiverse-v9",
+      "name": "SIÊU VŨ TRỤ MARVEL ĐA VŨ TRỤ — MCU + COMICS 616 + MULTIVERSE (50.000 Chunk • V9 Int8 1536d)",
+      "version": "9.2",
+      "description": "Siêu kho dữ liệu Đa vũ trụ Marvel chuẩn V9 Int8 Streaming (144.04 MB raw / nén .gz 51.01 MB chia 2 part): 34.464 chunk Earth-616 & Đa vũ trụ (Marvel Database XML 2.07 GB) + 15.298 chunk MCU Phase 1–6 (MCU Wiki XML 507 MB) + 238 chunk tiếng Việt (32 lõi Power Tiering/Infinity Stones/Multiverse + 206 bài Wikipedia VI). Đầy đủ Origin, Powers, Gear, 500 Thẻ Nhân Vật, 3.500 thực thể & 36 Arc Timeline. Cần The Infinity Tale v10.34+.",
+      "changelog": [
+        "Ra mắt Siêu File Marvel Đa Vũ Trụ v9.2 (50.000 chunk Hybrid 1536d, 0 lỗi markup)",
+        "Kết hợp Earth-616 + Multiverse (1610, 6160, 10005, 65, 928, 838, 2149...) + MCU Phase 1–6 + 238 mục tiếng Việt",
+        "500 Thẻ Nhân Vật (có ngoại hình/aliases), 3.500 thực thể & 36 Arc Timeline (tải tự nối 2 part Zero-OOM)"
+      ],
+      "packType": "lore",
+      "vectorDim": 1536,
+      "chunkCount": 50000,
+      "cardCount": 500,
+      "sizeBytes": 53489536,
+      "downloadUrl": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/v9.2/Marvel_Multiverse_50K_V9_1536d.v9.ndjson.gz",
+      "downloadParts": [
+        "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/v9.2/Marvel_Multiverse_50K_V9_1536d.v9.ndjson.gz.part1",
+        "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/v9.2/Marvel_Multiverse_50K_V9_1536d.v9.ndjson.gz.part2"
       ],
       "updatedAt": "2026-12-25"
     },
