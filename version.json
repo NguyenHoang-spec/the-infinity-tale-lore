@@ -1,15 +1,16 @@
 {
-  "version": "10.52",
-  "versionCode": 1052,
+  "version": "10.53",
+  "versionCode": 1053,
   "releaseDate": "2026-12-25",
   "minNativeVersion": "10.13",
   "changelog": [
-    "Bịt nốt đường lọt cuối cùng của rác tự thoại Thinking/JSON trên Neon Xhigh: kiểm tra isLeakedMetaOrBrokenOutput ngay cả khi AI gói câu rác vào bên trong trường 'narrative' của một JSON hợp lệ (do responseSchema), nếu dính rác là rethrow ép Retry ngay ở temperature 1.0 (lượt đầu vẫn giữ 1.4).",
-    "Bổ sung nhận diện các cụm mới: 'noextra', 'raw control token', 'haven't output yet'."
+    "Nâng cấp Chống lặp lên Luật Trần Tối Đa 2 Lần: quét mở đầu + 3 đoạn cuối (bao gồm phần áp chót) của 6 lượt gần nhất và cấm mọi mô-típ mở cảnh, chuyển cảnh áp chót, thoại trêu hay kết cảnh đã xuất hiện 2 lần bị lặp lần thứ 3.",
+    "Chuyển Storyteller từ Turn 1 trở đi sang chế độ Văn bản thuần (gỡ ép JSON Schema/responseMimeType): trị tận gốc xung đột Constrained Decoding làm pg-gemini-4-neon-xhigh nổ rác 47–57 tokens và phải retry nhiều lần (Chronos & Steward vẫn giữ JSON chuẩn).",
+    "Hiển thị trực tiếp trạng thái xử lý thật bên dưới 'Thiên Đạo Diễn Sinh...' (đồng bộ Chronos/Steward → truy xuất ký ức → viết diễn biến mới → thông báo nếu tự thử lại)."
   ],
   "ota": {
-    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.52.zip",
-    "sizeBytes": 823168
+    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.53.zip",
+    "sizeBytes": 823663
   },
   "downloads": {
     "website": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases",
