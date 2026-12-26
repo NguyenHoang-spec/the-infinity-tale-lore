@@ -1,15 +1,14 @@
 {
-  "version": "10.59",
-  "versionCode": 1059,
+  "version": "10.60",
+  "versionCode": 1060,
   "releaseDate": "2026-12-26",
   "minNativeVersion": "10.13",
   "changelog": [
-    "Thiết kế mới Thư Viện Thiên Mệnh theo phong cách Spotlight + Danh Sách Gọn (Kiểu 3): save chơi gần nhất hiển thị thẻ lớn nổi bật ở đỉnh với nút Tiếp Tục Hành Trình 1 chạm, các save còn lại xếp danh sách gọn có thumbnail + số lượt + nút Play nhanh.",
-    "Gom gọn các thao tác phụ (Đổi tên, Xuất file, Dùng làm mẫu, Nhân bản, Sửa kẹt turn cuối, Xóa có xác nhận) vào menu ⋯ và thêm nút Nhập Save nhanh ngay trên thanh tiêu đề."
+    "Sửa lỗi menu ⋯ trên thẻ Spotlight ở Thư Viện Thiên Mệnh bị cắt nửa trên do khung cuộn: chuyển sang Action Sheet cố định (bottom sheet trên ĐT / popup giữa trên PC), hiện đủ toàn bộ 6 thao tác cho mọi save."
   ],
   "ota": {
-    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.59.zip",
-    "sizeBytes": 829046
+    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.60.zip",
+    "sizeBytes": 829198
   },
   "downloads": {
     "website": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases",
