@@ -1,16 +1,15 @@
 {
-  "version": "10.61",
-  "versionCode": 1061,
-  "releaseDate": "2026-12-26",
+  "version": "10.62",
+  "versionCode": 1062,
+  "releaseDate": "2026-12-27",
   "minNativeVersion": "10.13",
   "changelog": [
-    "Sửa triệt để lỗi Deadlock hàng đợi ngầm (bgQueue) trong geminiService.ts: tách vòng lặp Auto-Retry ra ngoài withPrioritySlot và giữ slot đồng bộ trong drainBgQueue, giúp AI RAG Facts & Wiki tự tạo mượt mà ngay sau mỗi lượt mà không bao giờ bị treo kẹt ở 0/2.",
-    "Tách embedding cục bộ chạy song song không chặn tiến trình RAG/Wiki sau khi Chronos & Steward hoàn tất.",
-    "Khôi phục nguyên vẹn khối Anti-OOC nghiêm ngặt (ULTRA-STRICT CHARACTER INTEGRITY) trong nsfwPrompt.ts song song với lối tả đa giác quan mới."
+    "Sửa lỗi treo cứng popup ĐANG TẠO RAG FACT [2/3] khi PG Executor đã chạy xong (Chạy 0): bỏ await response.return() gây kẹt Keep-Alive stream trên Android WebView, đóng stream không chặn + AbortController khi nhận finishReason.",
+    "Thêm watchdog 60 giây chống treo stream cho các tác vụ ngầm (RAG/Wiki) và tự động hủy sạch tiến trình quét RAG khi bấm Dừng hoặc thoát về Trang Chủ."
   ],
   "ota": {
-    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.61.zip",
-    "sizeBytes": 829612
+    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.62.zip",
+    "sizeBytes": 830071
   },
   "downloads": {
     "website": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases",
