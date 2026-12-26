@@ -1,15 +1,14 @@
 {
-  "version": "10.62",
-  "versionCode": 1062,
+  "version": "10.63",
+  "versionCode": 1063,
   "releaseDate": "2026-12-27",
   "minNativeVersion": "10.13",
   "changelog": [
-    "Sửa lỗi treo cứng popup ĐANG TẠO RAG FACT [2/3] khi PG Executor đã chạy xong (Chạy 0): bỏ await response.return() gây kẹt Keep-Alive stream trên Android WebView, đóng stream không chặn + AbortController khi nhận finishReason.",
-    "Thêm watchdog 60 giây chống treo stream cho các tác vụ ngầm (RAG/Wiki) và tự động hủy sạch tiến trình quét RAG khi bấm Dừng hoặc thoát về Trang Chủ."
+    "Tự động lấy ảnh chân dung chính chủ từ AniList làm Avatar cho ô Wiki NPC (chỉ kích hoạt trên các save Anime / Tổng Mạn / Manga / Light Novel, khớp tên chặt chống lấy nhầm và tự lưu cache vào IndexedDB; các thể loại khác giữ nguyên không đụng tới)."
   ],
   "ota": {
-    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.62.zip",
-    "sizeBytes": 830071
+    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.63.zip",
+    "sizeBytes": 831825
   },
   "downloads": {
     "website": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases",
