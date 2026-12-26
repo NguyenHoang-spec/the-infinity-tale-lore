@@ -1,14 +1,15 @@
 {
-  "version": "10.58",
-  "versionCode": 1058,
+  "version": "10.59",
+  "versionCode": 1059,
   "releaseDate": "2026-12-26",
   "minNativeVersion": "10.13",
   "changelog": [
-    "Tinh chỉnh nsfwPrompt.ts: gỡ bỏ cụm 'sự giằng co giữa lý trí với cơn nứng' theo yêu cầu, giữ trọn văn phong đa giác quan sống động và từ ngữ trực diện."
+    "Thiết kế mới Thư Viện Thiên Mệnh theo phong cách Spotlight + Danh Sách Gọn (Kiểu 3): save chơi gần nhất hiển thị thẻ lớn nổi bật ở đỉnh với nút Tiếp Tục Hành Trình 1 chạm, các save còn lại xếp danh sách gọn có thumbnail + số lượt + nút Play nhanh.",
+    "Gom gọn các thao tác phụ (Đổi tên, Xuất file, Dùng làm mẫu, Nhân bản, Sửa kẹt turn cuối, Xóa có xác nhận) vào menu ⋯ và thêm nút Nhập Save nhanh ngay trên thanh tiêu đề."
   ],
   "ota": {
-    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.58.zip",
-    "sizeBytes": 827763
+    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.59.zip",
+    "sizeBytes": 829046
   },
   "downloads": {
     "website": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases",
