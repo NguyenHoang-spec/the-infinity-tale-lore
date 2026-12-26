@@ -1,14 +1,16 @@
 {
-  "version": "10.60",
-  "versionCode": 1060,
+  "version": "10.61",
+  "versionCode": 1061,
   "releaseDate": "2026-12-26",
   "minNativeVersion": "10.13",
   "changelog": [
-    "Sửa lỗi menu ⋯ trên thẻ Spotlight ở Thư Viện Thiên Mệnh bị cắt nửa trên do khung cuộn: chuyển sang Action Sheet cố định (bottom sheet trên ĐT / popup giữa trên PC), hiện đủ toàn bộ 6 thao tác cho mọi save."
+    "Sửa triệt để lỗi Deadlock hàng đợi ngầm (bgQueue) trong geminiService.ts: tách vòng lặp Auto-Retry ra ngoài withPrioritySlot và giữ slot đồng bộ trong drainBgQueue, giúp AI RAG Facts & Wiki tự tạo mượt mà ngay sau mỗi lượt mà không bao giờ bị treo kẹt ở 0/2.",
+    "Tách embedding cục bộ chạy song song không chặn tiến trình RAG/Wiki sau khi Chronos & Steward hoàn tất.",
+    "Khôi phục nguyên vẹn khối Anti-OOC nghiêm ngặt (ULTRA-STRICT CHARACTER INTEGRITY) trong nsfwPrompt.ts song song với lối tả đa giác quan mới."
   ],
   "ota": {
-    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.60.zip",
-    "sizeBytes": 829198
+    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.61.zip",
+    "sizeBytes": 829612
   },
   "downloads": {
     "website": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases",
