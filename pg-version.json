@@ -1,16 +1,17 @@
 {
-  "version": "2.1.6",
-  "versionCode": 51,
-  "minNativeVersionCode": 51,
-  "releaseDate": "2026-12-25",
+  "version": "2.1.7",
+  "versionCode": 52,
+  "minNativeVersionCode": 52,
+  "releaseDate": "2026-12-26",
   "changelog": [
-    "Hỗ trợ Hyper Island trên HyperOS 4 (Android 16 Live Updates + Focus Notification) kèm avatar tròn của app PG Executor.",
-    "Thu gọn nhãn trên viên thuốc Hyper Island thành dạng siêu gọn 'Chạy/Xong' (vd: 1/25) để ôm sát nốt ruồi camera, không còn khoảng đen thừa; chạm vào đảo để xem đầy đủ thông tin GCLI."
+    "Đổi khung avatar trên viên thuốc Hyper Island & thông báo sang dạng hình tròn thẩm mỹ hơn (ic_launcher_round).",
+    "Khôi phục lại định dạng nhãn 'Chạy X / Xong Y' rõ ràng trên Hyper Island.",
+    "Thêm nút bật/ngắt kết nối GCLI ('Ngắt kết nối' / 'Kết nối') ngay trên thẻ Hyper Island & thanh thông báo mà không cần mở app."
   ],
   "ota": {
     "scriptUrl": ""
   },
   "downloads": {
-    "apkUrl": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/pg-v2.1.6/PG-Executor-v2.1.6-VN.apk"
+    "apkUrl": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/pg-v2.1.7/PG-Executor-v2.1.7-VN.apk"
   }
 }
