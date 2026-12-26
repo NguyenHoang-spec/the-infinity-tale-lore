@@ -1,16 +1,15 @@
 {
-  "version": "10.56",
-  "versionCode": 1056,
+  "version": "10.57",
+  "versionCode": 1057,
   "releaseDate": "2026-12-26",
   "minNativeVersion": "10.13",
   "changelog": [
-    "Lưu bền vững Độ Tối, Độ Mờ (Blur) và Vị Trí Khung Hình (Crop Focus) theo từng file save & mặc định khi tạo game mới — không còn bị reset về center center khi thoát ra Home/mở lại.",
-    "Thêm công cụ Cắt Ảnh (ImageCropModal) trực tiếp trong Kho Ảnh (Menu chính & trong game): kéo-zoom cảm ứng/chuột, tỷ lệ 9:16, 16:9, 3:4, 1:1, 4:3, Gốc, đảo chiều, lưu ảnh mới hoặc ghi đè.",
-    "Kiểm tra & sửa 5 lỗi nghiêm trọng trong hệ thống AI Wiki & RAG Facts: sửa lỗi systemInstruction bị SDK bỏ qua trong runRagFactSystem, phân biệt lỗi API (failed) để không đánh dấu quét khống, sửa mâu thuẫn Quy tắc 1 vs 7 của Wiki, kích hoạt chạy trực tiếp sau mỗi lượt với save cũ (autoCodex undefined) theo thứ tự tuần tự, và thêm khóa chống chạy trùng + nút Dừng phản hồi tức thì."
+    "Nâng cấp nsfwPrompt.ts theo hướng điện ảnh đa giác quan & tâm lý dục vọng sống động (bỏ lối viết cơ học kiểu bác sĩ giải phẫu), giữ nguyên 100% từ ngữ trực diện & tục.",
+    "Dọn sạch các chi tiết phá mood (chuột rút/lóng ngóng/tuột bao), bỏ câu ví dụ dễ kích nhầm bộ lọc Non-con, thống nhất 1 quy chuẩn âm thanh-nhịp độ và rút gọn các quy tắc lặp lại cho AI viết cuốn hơn."
   ],
   "ota": {
-    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.56.zip",
-    "sizeBytes": 830101
+    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.57.zip",
+    "sizeBytes": 827800
   },
   "downloads": {
     "website": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases",
