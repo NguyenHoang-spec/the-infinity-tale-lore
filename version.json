@@ -1,14 +1,15 @@
 {
-  "version": "10.63",
-  "versionCode": 1063,
+  "version": "10.64",
+  "versionCode": 1064,
   "releaseDate": "2026-12-27",
   "minNativeVersion": "10.13",
   "changelog": [
-    "Tự động lấy ảnh chân dung chính chủ từ AniList làm Avatar cho ô Wiki NPC (chỉ kích hoạt trên các save Anime / Tổng Mạn / Manga / Light Novel, khớp tên chặt chống lấy nhầm và tự lưu cache vào IndexedDB; các thể loại khác giữ nguyên không đụng tới)."
+    "Sửa triệt để lỗi 'ký ức ma' khi bấm Hoàn tác / Tạo lại lúc AI RAG hoặc Wiki chưa chạy xong: kiểm tra lại db.turns.get(modelTurnId) trước mọi lệnh ghi RAG Facts, Wiki và memoryChunks.",
+    "Tự động dọn sạch các RAG Facts / memoryChunks mồ côi vượt quá lượt cuối hiện có khi mở lại file save."
   ],
   "ota": {
-    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.63.zip",
-    "sizeBytes": 831825
+    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.64.zip",
+    "sizeBytes": 832006
   },
   "downloads": {
     "website": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases",
