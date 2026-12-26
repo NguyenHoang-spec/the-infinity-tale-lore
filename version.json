@@ -1,15 +1,14 @@
 {
-  "version": "10.57",
-  "versionCode": 1057,
+  "version": "10.58",
+  "versionCode": 1058,
   "releaseDate": "2026-12-26",
   "minNativeVersion": "10.13",
   "changelog": [
-    "Nâng cấp nsfwPrompt.ts theo hướng điện ảnh đa giác quan & tâm lý dục vọng sống động (bỏ lối viết cơ học kiểu bác sĩ giải phẫu), giữ nguyên 100% từ ngữ trực diện & tục.",
-    "Dọn sạch các chi tiết phá mood (chuột rút/lóng ngóng/tuột bao), bỏ câu ví dụ dễ kích nhầm bộ lọc Non-con, thống nhất 1 quy chuẩn âm thanh-nhịp độ và rút gọn các quy tắc lặp lại cho AI viết cuốn hơn."
+    "Tinh chỉnh nsfwPrompt.ts: gỡ bỏ cụm 'sự giằng co giữa lý trí với cơn nứng' theo yêu cầu, giữ trọn văn phong đa giác quan sống động và từ ngữ trực diện."
   ],
   "ota": {
-    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.57.zip",
-    "sizeBytes": 827800
+    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.58.zip",
+    "sizeBytes": 827763
   },
   "downloads": {
     "website": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases",
