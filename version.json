@@ -1,15 +1,14 @@
 {
-  "version": "10.69",
-  "versionCode": 1069,
+  "version": "10.70",
+  "versionCode": 1070,
   "releaseDate": "2026-12-27",
   "minNativeVersion": "10.13",
   "changelog": [
-    "Nối Đồng bộ Thời gian thực (Live In-Game Sync) trực tiếp vào bên trong màn hình chơi truyện (`GameUI`): mở cùng 1 file save trên cả PC và Điện thoại, hễ bên này chơi xong lượt mới là bên kia tự hiện lượt mới + chỉ số ngay trước mắt sau 1-2 giây (không cần thoát ra Home).",
-    "Đồng bộ trọn vẹn 100% dữ liệu File Save (bao gồm tự đẩy lại ngay sau khi Wiki RAG, Wiki thường, sửa chỉ số, sửa lượt hoặc đổi cài đặt save hoàn tất) — và loại trừ riêng Cỡ chữ (`fontSize`) để PC và Điện thoại giữ cỡ chữ thoải mái riêng."
+    "Con trỏ chuột Kiếm cổ phong & Hiệu ứng Kiếm Khí khi click cho PC / Web: mặc định bật Tiên Kiếm (phát sáng khi rê chuột lên nút, giữ nguyên con trỏ chữ khi gõ), kèm bộ chọn 4 kiểu (Tiên Kiếm • Hắc Kiếm Ám Kim • Bút Lông Thiên Đạo • Mặc Định) và công tắc Bật/Tắt tóe kiếm khí ngay trong Giao Diện + nút đổi nhanh ở góc trên phải màn hình chính."
   ],
   "ota": {
-    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.69.zip",
-    "sizeBytes": 916333
+    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.70.zip",
+    "sizeBytes": 919784
   },
   "downloads": {
     "website": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases",
