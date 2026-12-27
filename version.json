@@ -1,14 +1,14 @@
 {
-  "version": "10.71",
-  "versionCode": 1071,
+  "version": "10.72",
+  "versionCode": 1072,
   "releaseDate": "2026-12-27",
   "minNativeVersion": "10.13",
   "changelog": [
-    "Thu gọn toàn bộ con trỏ chuột PC xuống tỷ lệ chuẩn 20-22px siêu linh hoạt & mở rộng thành bộ 6 kiểu (+ Mặc định): Đoản Kiếm Thanh Quang, Kiếm Khí Tối Giản, Hắc Kiếm Ám Kim, Phi Đao Ngọc Bích, Mũi Tên Kiếm Ý, Ngòi Bút Thiên Đạo — kèm hiệu ứng kiếm khí khi click thu gọn mượt mắt."
+    "Mở rộng tự động lấy ảnh chân dung NPC trong Wiki cho TẤT CẢ thể loại (Đời Thực, Marvel/MCU, Kiếm Hiệp/Tu Tiên, Anime/Donghua, Lịch Sử) kèm bộ lọc chống ảnh dìm: tự chọn nguồn đẹp nhất theo bối cảnh (AniList key-art, Wikipedia chân dung 600px+ tỉ lệ dọc/vuông), tự loại bỏ ảnh mờ, ảnh nhóm cắt ngang, logo, biểu tượng và mugshot."
   ],
   "ota": {
-    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.71.zip",
-    "sizeBytes": 920311
+    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.72.zip",
+    "sizeBytes": 921214
   },
   "downloads": {
     "website": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases",
