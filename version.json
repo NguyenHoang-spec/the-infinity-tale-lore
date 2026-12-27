@@ -1,15 +1,15 @@
 {
-  "version": "10.66",
-  "versionCode": 1066,
+  "version": "10.67",
+  "versionCode": 1067,
   "releaseDate": "2026-12-27",
   "minNativeVersion": "10.13",
   "changelog": [
-    "Nhúng sẵn cấu hình Firebase Cloud Sync riêng của game (không cần dán JSON/Sync ID/PIN): mở nút Đám Mây góc trên phải màn hình chính, đăng nhập 1 tài khoản Email + Mật khẩu (hoặc Google trên Web) trên cả Điện thoại & PC là tự đồng bộ 2 chiều từng Save theo thời gian thực.",
-    "Lưu trữ tách biệt theo đúng luật bảo mật Firestore `/users/{uid}/saves/{cloudUuid}` — chỉ đúng tài khoản của bạn mới đọc/ghi được file save của mình."
+    "Bổ sung Đồng bộ Thời gian thực (Firestore onSnapshot) + tự kiểm tra lại khi quay lại app hoặc mở Thư Viện Thiên Mệnh: chơi xong lượt mới trên PC là Điện thoại tự nhảy lên đúng lượt mới trong 1-2 giây (không cần bấm nút, không bị lệch do timestamp mở save).",
+    "Sửa triệt để lỗi 'hồi sinh save đã xóa': xóa save trong Thư Viện Thiên Mệnh sẽ gắn cờ xóa (tombstone) & dọn sạch gói dữ liệu trên Cloud, tự động xóa đồng bộ trên máy kia; bấm Ép Đẩy Tất Cả cũng tự dọn sạch mọi save rác cũ trên Cloud."
   ],
   "ota": {
-    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.66.zip",
-    "sizeBytes": 914515
+    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.67.zip",
+    "sizeBytes": 915907
   },
   "downloads": {
     "website": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases",
