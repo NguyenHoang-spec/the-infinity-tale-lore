@@ -1,15 +1,15 @@
 {
-  "version": "10.67",
-  "versionCode": 1067,
+  "version": "10.68",
+  "versionCode": 1068,
   "releaseDate": "2026-12-27",
   "minNativeVersion": "10.13",
   "changelog": [
-    "Bổ sung Đồng bộ Thời gian thực (Firestore onSnapshot) + tự kiểm tra lại khi quay lại app hoặc mở Thư Viện Thiên Mệnh: chơi xong lượt mới trên PC là Điện thoại tự nhảy lên đúng lượt mới trong 1-2 giây (không cần bấm nút, không bị lệch do timestamp mở save).",
-    "Sửa triệt để lỗi 'hồi sinh save đã xóa': xóa save trong Thư Viện Thiên Mệnh sẽ gắn cờ xóa (tombstone) & dọn sạch gói dữ liệu trên Cloud, tự động xóa đồng bộ trên máy kia; bấm Ép Đẩy Tất Cả cũng tự dọn sạch mọi save rác cũ trên Cloud."
+    "Chống tụt lượt & miễn nhiễm 100% lệch đồng hồ PC ↔ Điện thoại: bổ sung bộ đếm phiên bản đơn điệu `syncRev` + quy tắc bảo vệ số lượt (bản ít lượt hơn trên Cloud không bao giờ ghi đè bản nhiều lượt hơn trên máy).",
+    "Khóa bảo vệ `dirtySessionIds` chống xung đột khi bấm Thoát về Home lúc chưa đẩy xong, đồng thời đẩy ngầm ngay sau 0.6s kể từ khi Storyteller lưu xong lượt mới (và đẩy bồi sau khi Chronos/Steward cập nhật xong chỉ số)."
   ],
   "ota": {
-    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.67.zip",
-    "sizeBytes": 915907
+    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.68.zip",
+    "sizeBytes": 916123
   },
   "downloads": {
     "website": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases",
