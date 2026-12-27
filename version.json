@@ -1,15 +1,15 @@
 {
-  "version": "10.68",
-  "versionCode": 1068,
+  "version": "10.69",
+  "versionCode": 1069,
   "releaseDate": "2026-12-27",
   "minNativeVersion": "10.13",
   "changelog": [
-    "Chống tụt lượt & miễn nhiễm 100% lệch đồng hồ PC ↔ Điện thoại: bổ sung bộ đếm phiên bản đơn điệu `syncRev` + quy tắc bảo vệ số lượt (bản ít lượt hơn trên Cloud không bao giờ ghi đè bản nhiều lượt hơn trên máy).",
-    "Khóa bảo vệ `dirtySessionIds` chống xung đột khi bấm Thoát về Home lúc chưa đẩy xong, đồng thời đẩy ngầm ngay sau 0.6s kể từ khi Storyteller lưu xong lượt mới (và đẩy bồi sau khi Chronos/Steward cập nhật xong chỉ số)."
+    "Nối Đồng bộ Thời gian thực (Live In-Game Sync) trực tiếp vào bên trong màn hình chơi truyện (`GameUI`): mở cùng 1 file save trên cả PC và Điện thoại, hễ bên này chơi xong lượt mới là bên kia tự hiện lượt mới + chỉ số ngay trước mắt sau 1-2 giây (không cần thoát ra Home).",
+    "Đồng bộ trọn vẹn 100% dữ liệu File Save (bao gồm tự đẩy lại ngay sau khi Wiki RAG, Wiki thường, sửa chỉ số, sửa lượt hoặc đổi cài đặt save hoàn tất) — và loại trừ riêng Cỡ chữ (`fontSize`) để PC và Điện thoại giữ cỡ chữ thoải mái riêng."
   ],
   "ota": {
-    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.68.zip",
-    "sizeBytes": 916123
+    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.69.zip",
+    "sizeBytes": 916333
   },
   "downloads": {
     "website": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases",
