@@ -1,15 +1,15 @@
 {
-  "version": "10.73",
-  "versionCode": 1073,
+  "version": "10.74",
+  "versionCode": 1074,
   "releaseDate": "2026-12-27",
   "minNativeVersion": "10.13",
   "changelog": [
-    "Tự động quét ngầm gắn ảnh chân dung cho toàn bộ NPC trong file save cũ ngay khi mở bảng Wiki (không cần bấm mở từng nhân vật).",
-    "Loại trừ toàn bộ ảnh nền save & ảnh nền toàn cục (backgroundImageUrl, độ mờ, độ tối, vị trí) khỏi Đồng bộ Đám mây để PC giữ nền ngang riêng, Điện thoại giữ nền dọc riêng và đồng bộ nhanh hơn."
+    "Khóa cứng AniList chỉ chạy trên save Anime/Donghua (save Đời Thực, Lịch Sử, Marvel tuyệt đối không bao giờ bị gắn nhầm ảnh anime waifu cho người thật như Albert Einstein!).",
+    "Gom truy vấn Wikipedia theo lô 25 NPC / 1 request (0 bao giờ bị lỗi 429 Too Many Requests) + tự động dọn và thay lại ảnh thật cho các NPC lỡ bị gắn nhầm ảnh anilist.co trước đó."
   ],
   "ota": {
-    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.73.zip",
-    "sizeBytes": 921403
+    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.74.zip",
+    "sizeBytes": 922502
   },
   "downloads": {
     "website": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases",
