@@ -1,14 +1,15 @@
 {
-  "version": "10.72",
-  "versionCode": 1072,
+  "version": "10.73",
+  "versionCode": 1073,
   "releaseDate": "2026-12-27",
   "minNativeVersion": "10.13",
   "changelog": [
-    "Mở rộng tự động lấy ảnh chân dung NPC trong Wiki cho TẤT CẢ thể loại (Đời Thực, Marvel/MCU, Kiếm Hiệp/Tu Tiên, Anime/Donghua, Lịch Sử) kèm bộ lọc chống ảnh dìm: tự chọn nguồn đẹp nhất theo bối cảnh (AniList key-art, Wikipedia chân dung 600px+ tỉ lệ dọc/vuông), tự loại bỏ ảnh mờ, ảnh nhóm cắt ngang, logo, biểu tượng và mugshot."
+    "Tự động quét ngầm gắn ảnh chân dung cho toàn bộ NPC trong file save cũ ngay khi mở bảng Wiki (không cần bấm mở từng nhân vật).",
+    "Loại trừ toàn bộ ảnh nền save & ảnh nền toàn cục (backgroundImageUrl, độ mờ, độ tối, vị trí) khỏi Đồng bộ Đám mây để PC giữ nền ngang riêng, Điện thoại giữ nền dọc riêng và đồng bộ nhanh hơn."
   ],
   "ota": {
-    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.72.zip",
-    "sizeBytes": 921214
+    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.73.zip",
+    "sizeBytes": 921403
   },
   "downloads": {
     "website": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases",
