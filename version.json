@@ -1,15 +1,15 @@
 {
-  "version": "10.64",
-  "versionCode": 1064,
+  "version": "10.65",
+  "versionCode": 1065,
   "releaseDate": "2026-12-27",
   "minNativeVersion": "10.13",
   "changelog": [
-    "Sửa triệt để lỗi 'ký ức ma' khi bấm Hoàn tác / Tạo lại lúc AI RAG hoặc Wiki chưa chạy xong: kiểm tra lại db.turns.get(modelTurnId) trước mọi lệnh ghi RAG Facts, Wiki và memoryChunks.",
-    "Tự động dọn sạch các RAG Facts / memoryChunks mồ côi vượt quá lượt cuối hiện có khi mở lại file save."
+    "Nâng cấp Đồng bộ Đám mây (Firebase Firestore) sang cơ chế Tự động Đồng bộ 2 chiều theo từng File Save (kiểu Steam Cloud) giữa Điện thoại ↔ PC: tự nén gzip và đẩy ngầm riêng Save vừa chơi sau mỗi lượt / Hoàn tác / thoát về Home, tự kéo Save mới hơn khi mở máy kia mà không bao giờ ghi đè Save khác.",
+    "Bổ sung đồng bộ đầy đủ bảng memoryChunks, cài đặt nền/font mặc định, nút Đồng bộ Đám mây có chấm trạng thái trực tiếp trên màn hình chính và hướng dẫn 4 bước tạo Firebase miễn phí ngay trong app."
   ],
   "ota": {
-    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.64.zip",
-    "sizeBytes": 832006
+    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.65.zip",
+    "sizeBytes": 887845
   },
   "downloads": {
     "website": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases",
