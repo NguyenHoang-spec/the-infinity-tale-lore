@@ -1,14 +1,14 @@
 {
-  "version": "10.70",
-  "versionCode": 1070,
+  "version": "10.71",
+  "versionCode": 1071,
   "releaseDate": "2026-12-27",
   "minNativeVersion": "10.13",
   "changelog": [
-    "Con trỏ chuột Kiếm cổ phong & Hiệu ứng Kiếm Khí khi click cho PC / Web: mặc định bật Tiên Kiếm (phát sáng khi rê chuột lên nút, giữ nguyên con trỏ chữ khi gõ), kèm bộ chọn 4 kiểu (Tiên Kiếm • Hắc Kiếm Ám Kim • Bút Lông Thiên Đạo • Mặc Định) và công tắc Bật/Tắt tóe kiếm khí ngay trong Giao Diện + nút đổi nhanh ở góc trên phải màn hình chính."
+    "Thu gọn toàn bộ con trỏ chuột PC xuống tỷ lệ chuẩn 20-22px siêu linh hoạt & mở rộng thành bộ 6 kiểu (+ Mặc định): Đoản Kiếm Thanh Quang, Kiếm Khí Tối Giản, Hắc Kiếm Ám Kim, Phi Đao Ngọc Bích, Mũi Tên Kiếm Ý, Ngòi Bút Thiên Đạo — kèm hiệu ứng kiếm khí khi click thu gọn mượt mắt."
   ],
   "ota": {
-    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.70.zip",
-    "sizeBytes": 919784
+    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.71.zip",
+    "sizeBytes": 920311
   },
   "downloads": {
     "website": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases",
