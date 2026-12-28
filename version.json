@@ -1,14 +1,14 @@
 {
-  "version": "10.75",
-  "versionCode": 1075,
+  "version": "10.76",
+  "versionCode": 1076,
   "releaseDate": "2026-12-28",
   "minNativeVersion": "10.13",
   "changelog": [
-    "Nâng cấp toàn diện giao thức Biên Đạo Combat Thực Chiến cho mọi thể loại trong System Prompt (không chèn ví dụ cứng): cấm lướt trận bằng lời tóm tắt số hiệp, biên đạo rõ chuỗi trao đổi chiêu theo nhân quả không gian/bộ pháp/nhử bẫy/sơ hở, khắc họa trọng lượng vật lý & thương tích thực chiến, và đan xen tiết tấu nhanh – chậm điện ảnh."
+    "Siết chặt luật Bức Tường Thông Tin & Chống Dội Âm Chủ Đề trong System Prompt (không ví dụ cứng): giữ nguyên sự phong phú của chuyển góc nhìn đa tuyến, nhưng cấm thế giới/tổ chức ngoài và thuộc hạ đồng loạt trùng hợp bàn đúng hoặc dâng sẵn tài liệu cho ý tưởng mà nhân vật chính vừa mới nghĩ thầm trong cùng lượt."
   ],
   "ota": {
-    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.75.zip",
-    "sizeBytes": 922882
+    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.76.zip",
+    "sizeBytes": 923119
   },
   "downloads": {
     "website": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases",
