@@ -1,14 +1,14 @@
 {
-  "version": "10.76",
-  "versionCode": 1076,
+  "version": "10.77",
+  "versionCode": 1077,
   "releaseDate": "2026-12-28",
   "minNativeVersion": "10.13",
   "changelog": [
-    "Siết chặt luật Bức Tường Thông Tin & Chống Dội Âm Chủ Đề trong System Prompt (không ví dụ cứng): giữ nguyên sự phong phú của chuyển góc nhìn đa tuyến, nhưng cấm thế giới/tổ chức ngoài và thuộc hạ đồng loạt trùng hợp bàn đúng hoặc dâng sẵn tài liệu cho ý tưởng mà nhân vật chính vừa mới nghĩ thầm trong cùng lượt."
+    "Tự động lọc sạch dữ liệu rác trong `worldSettings.keyNpcs` (các tiêu đề Wikipedia chữ A bị gắn nhầm nhãn '(Nhân vật Quốc tế)' từ gói Đời Thực 50K cũ) ngay khi nạp file save và trước khi dựng System Prompt — giúp nhẹ token và không làm nhiễu bối cảnh chơi."
   ],
   "ota": {
-    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.76.zip",
-    "sizeBytes": 923119
+    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.77.zip",
+    "sizeBytes": 923676
   },
   "downloads": {
     "website": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases",
