@@ -1,14 +1,14 @@
 {
-  "version": "10.78",
-  "versionCode": 1078,
+  "version": "10.79",
+  "versionCode": 1079,
   "releaseDate": "2026-12-28",
   "minNativeVersion": "10.13",
   "changelog": [
-    "Sửa triệt để lỗi nhãn 'Không xác định' trong Wiki RAG: tự đồng bộ đúng giờ thật từ Chronos sang các RAG Fact cùng lượt, và khi mở lại save cũ sẽ tự đối chiếu đúng mốc giờ của chính lượt đó trong DB (hoặc gọi lại AI Chronos tính chuẩn giờ cho riêng lượt bị thiếu, tuyệt đối không lấy giờ lượt khác thay thế)."
+    "Sửa lỗi nút 'Dùng làm mẫu (Clone)' kéo ngầm gói Lore cũ (trainedPackIds & referenceContext tự động của gói Lore trước đó) sang thế giới mới: khi Clone giờ sẽ tự dọn sạch gói Lore ẩn để không làm nhiễu bối cảnh và tốn token."
   ],
   "ota": {
-    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.78.zip",
-    "sizeBytes": 924285
+    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.79.zip",
+    "sizeBytes": 924320
   },
   "downloads": {
     "website": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases",
