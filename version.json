@@ -1,14 +1,14 @@
 {
-  "version": "10.79",
-  "versionCode": 1079,
+  "version": "10.80",
+  "versionCode": 1080,
   "releaseDate": "2026-12-28",
   "minNativeVersion": "10.13",
   "changelog": [
-    "Sửa lỗi nút 'Dùng làm mẫu (Clone)' kéo ngầm gói Lore cũ (trainedPackIds & referenceContext tự động của gói Lore trước đó) sang thế giới mới: khi Clone giờ sẽ tự dọn sạch gói Lore ẩn để không làm nhiễu bối cảnh và tốn token."
+    "Nâng cấp nút 'Nhân bản save' (Duplicate): sao chép đầy đủ 100% Lịch sử, Wiki thường, Wiki RAG (ragFacts), Ký ức cảnh (memoryChunks) và Sự kiện (gameEvents), đồng thời cấp mã cloudUuid mới độc lập để không xung đột với save gốc khi Đồng bộ Đám mây."
   ],
   "ota": {
-    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.79.zip",
-    "sizeBytes": 924320
+    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.80.zip",
+    "sizeBytes": 924482
   },
   "downloads": {
     "website": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases",
