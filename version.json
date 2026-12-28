@@ -1,15 +1,14 @@
 {
-  "version": "10.74",
-  "versionCode": 1074,
-  "releaseDate": "2026-12-27",
+  "version": "10.75",
+  "versionCode": 1075,
+  "releaseDate": "2026-12-28",
   "minNativeVersion": "10.13",
   "changelog": [
-    "Khóa cứng AniList chỉ chạy trên save Anime/Donghua (save Đời Thực, Lịch Sử, Marvel tuyệt đối không bao giờ bị gắn nhầm ảnh anime waifu cho người thật như Albert Einstein!).",
-    "Gom truy vấn Wikipedia theo lô 25 NPC / 1 request (0 bao giờ bị lỗi 429 Too Many Requests) + tự động dọn và thay lại ảnh thật cho các NPC lỡ bị gắn nhầm ảnh anilist.co trước đó."
+    "Nâng cấp toàn diện giao thức Biên Đạo Combat Thực Chiến cho mọi thể loại trong System Prompt (không chèn ví dụ cứng): cấm lướt trận bằng lời tóm tắt số hiệp, biên đạo rõ chuỗi trao đổi chiêu theo nhân quả không gian/bộ pháp/nhử bẫy/sơ hở, khắc họa trọng lượng vật lý & thương tích thực chiến, và đan xen tiết tấu nhanh – chậm điện ảnh."
   ],
   "ota": {
-    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.74.zip",
-    "sizeBytes": 922502
+    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.75.zip",
+    "sizeBytes": 922882
   },
   "downloads": {
     "website": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases",
