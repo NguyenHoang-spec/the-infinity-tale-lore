@@ -1,14 +1,14 @@
 {
-  "version": "10.77",
-  "versionCode": 1077,
+  "version": "10.78",
+  "versionCode": 1078,
   "releaseDate": "2026-12-28",
   "minNativeVersion": "10.13",
   "changelog": [
-    "Tự động lọc sạch dữ liệu rác trong `worldSettings.keyNpcs` (các tiêu đề Wikipedia chữ A bị gắn nhầm nhãn '(Nhân vật Quốc tế)' từ gói Đời Thực 50K cũ) ngay khi nạp file save và trước khi dựng System Prompt — giúp nhẹ token và không làm nhiễu bối cảnh chơi."
+    "Sửa triệt để lỗi nhãn 'Không xác định' trong Wiki RAG: tự đồng bộ đúng giờ thật từ Chronos sang các RAG Fact cùng lượt, và khi mở lại save cũ sẽ tự đối chiếu đúng mốc giờ của chính lượt đó trong DB (hoặc gọi lại AI Chronos tính chuẩn giờ cho riêng lượt bị thiếu, tuyệt đối không lấy giờ lượt khác thay thế)."
   ],
   "ota": {
-    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.77.zip",
-    "sizeBytes": 923676
+    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.78.zip",
+    "sizeBytes": 924285
   },
   "downloads": {
     "website": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases",
