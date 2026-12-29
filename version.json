@@ -1,15 +1,14 @@
 {
-  "version": "10.84",
-  "versionCode": 1084,
+  "version": "10.85",
+  "versionCode": 1085,
   "releaseDate": "2026-12-29",
   "minNativeVersion": "10.13",
   "changelog": [
-    "Bỏ hoàn toàn kiểu chữ in nghiêng (*...*) trong văn bản truyện — tự động bóc dấu * và hiển thị chữ đứng thẳng rõ nét đồng bộ trên toàn bộ truyện.",
-    "Nâng cấp Quét lại chỉ số (Rescan Stats): tự động dò ngược toàn bộ lịch sử lượt cũ để khôi phục các nguồn thu cashflowStreams từng bị rơi mất trước v10.83, đồng thời gửi toàn diện Tóm tắt Ký ức (tối đa 12.000 ký tự thay vì 1.400 ký tự cuối) để Steward khôi phục đầy đủ các nguồn thu lớn đang hoạt động."
+    "Chuẩn hóa luật Chống Nâng Bi & Ma Sát Thực Tế (4b) và Phản Ứng Thế Giới (5) sang ngôn ngữ phổ quát 100% cho MỌI thể loại (Tu Tiên, Kiếm Hiệp, Anime, Fantasy, Đời Thực...), loại bỏ hoàn toàn các từ ngữ thiên về kinh doanh/hiện đại khiến AI hiểu nhầm phạm vi áp dụng."
   ],
   "ota": {
-    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.84.zip",
-    "sizeBytes": 925901
+    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.85.zip",
+    "sizeBytes": 925956
   },
   "downloads": {
     "website": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases",
