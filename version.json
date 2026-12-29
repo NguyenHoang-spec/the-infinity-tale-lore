@@ -1,14 +1,15 @@
 {
-  "version": "10.82",
-  "versionCode": 1082,
+  "version": "10.83",
+  "versionCode": 1083,
   "releaseDate": "2026-12-29",
   "minNativeVersion": "10.13",
   "changelog": [
-    "Sửa triệt để lỗi hiển thị ký tự backtick (`...`) và lỗi nghiêng chữ lộn xộn khi tên Wiki nằm lọt giữa cặp **đậm**/*nghiêng* trong NarrativeDisplay: gỡ sạch backtick, phân tích Markdown trước rồi mới gắn link Wiki bên trong và loại bỏ dấu * lẻ thừa (áp dụng ngay cho cả các lượt cũ đã lưu)."
+    "Bổ sung luật Chống Nâng Bi Tuyệt Đối & Duy Trì Ma Sát Thực Tế trong System Prompt (áp dụng mọi thể loại, không ví dụ cứng): đảm bảo đối thủ có phản đòn thực chất, dư luận có chiều hoài nghi/chỉ trích, cơ quan có rào cản và thành quả đi kèm đánh đổi hợp lý thay vì mọi tuyến đều thắng hoàn hảo 0 ma sát.",
+    "Sửa lỗi Steward làm mất các nguồn thu cũ trong cashflowStreams (trộn nguồn mới vào sổ cũ thay vì ghi đè) và bắt buộc trừ đúng tiền mặt/thẻ khi nhân vật mua sắm, ăn uống đời thường."
   ],
   "ota": {
-    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.82.zip",
-    "sizeBytes": 924701
+    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.83.zip",
+    "sizeBytes": 925440
   },
   "downloads": {
     "website": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases",
