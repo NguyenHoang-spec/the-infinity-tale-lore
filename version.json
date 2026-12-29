@@ -1,15 +1,14 @@
 {
-  "version": "10.81",
-  "versionCode": 1081,
-  "releaseDate": "2026-12-28",
+  "version": "10.82",
+  "versionCode": 1082,
+  "releaseDate": "2026-12-29",
   "minNativeVersion": "10.13",
   "changelog": [
-    "Sửa triệt để lỗi hiển thị 'Không xác định' ở Wiki RAG (Lượt 252, 254...): nâng giới hạn độ dài chuỗi thời gian từ 80 lên 220 ký tự để không tự cắt bỏ các mốc giờ có tên địa điểm dài, đồng thời sửa đúng phép khớp Math.ceil(turnIndex / 2) khi đọc giờ từ lượt gốc.",
-    "Sửa lỗi bị hổng lượt trong Wiki RAG (vd thiếu Lượt 253): chỉ đánh dấu ragFactScanned=true khi thực sự tạo được RAG Fact và tự động phát hiện, quét bù mọi lượt bị 0 fact khi mở lại save."
+    "Sửa triệt để lỗi hiển thị ký tự backtick (`...`) và lỗi nghiêng chữ lộn xộn khi tên Wiki nằm lọt giữa cặp **đậm**/*nghiêng* trong NarrativeDisplay: gỡ sạch backtick, phân tích Markdown trước rồi mới gắn link Wiki bên trong và loại bỏ dấu * lẻ thừa (áp dụng ngay cho cả các lượt cũ đã lưu)."
   ],
   "ota": {
-    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.81.zip",
-    "sizeBytes": 924611
+    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.82.zip",
+    "sizeBytes": 924701
   },
   "downloads": {
     "website": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases",
