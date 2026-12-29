@@ -1,15 +1,15 @@
 {
-  "version": "10.83",
-  "versionCode": 1083,
+  "version": "10.84",
+  "versionCode": 1084,
   "releaseDate": "2026-12-29",
   "minNativeVersion": "10.13",
   "changelog": [
-    "Bổ sung luật Chống Nâng Bi Tuyệt Đối & Duy Trì Ma Sát Thực Tế trong System Prompt (áp dụng mọi thể loại, không ví dụ cứng): đảm bảo đối thủ có phản đòn thực chất, dư luận có chiều hoài nghi/chỉ trích, cơ quan có rào cản và thành quả đi kèm đánh đổi hợp lý thay vì mọi tuyến đều thắng hoàn hảo 0 ma sát.",
-    "Sửa lỗi Steward làm mất các nguồn thu cũ trong cashflowStreams (trộn nguồn mới vào sổ cũ thay vì ghi đè) và bắt buộc trừ đúng tiền mặt/thẻ khi nhân vật mua sắm, ăn uống đời thường."
+    "Bỏ hoàn toàn kiểu chữ in nghiêng (*...*) trong văn bản truyện — tự động bóc dấu * và hiển thị chữ đứng thẳng rõ nét đồng bộ trên toàn bộ truyện.",
+    "Nâng cấp Quét lại chỉ số (Rescan Stats): tự động dò ngược toàn bộ lịch sử lượt cũ để khôi phục các nguồn thu cashflowStreams từng bị rơi mất trước v10.83, đồng thời gửi toàn diện Tóm tắt Ký ức (tối đa 12.000 ký tự thay vì 1.400 ký tự cuối) để Steward khôi phục đầy đủ các nguồn thu lớn đang hoạt động."
   ],
   "ota": {
-    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.83.zip",
-    "sizeBytes": 925440
+    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.84.zip",
+    "sizeBytes": 925901
   },
   "downloads": {
     "website": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases",
