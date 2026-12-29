@@ -1,16 +1,15 @@
 {
-  "version": "10.87",
-  "versionCode": 1087,
+  "version": "10.88",
+  "versionCode": 1088,
   "releaseDate": "2026-12-29",
   "minNativeVersion": "10.13",
   "changelog": [
-    "Gỡ bỏ hoàn toàn kiểu chữ in đậm (**...**) lẫn in nghiêng (*...*) trong văn bản truyện — mọi chữ hiển thị đồng nhất 1 kiểu chữ đứng thẳng (chỉ nổi màu các tên có liên kết Wiki).",
-    "Sửa lỗi liên kết Wiki bắt nhầm giữa từ (như 'NSA' chém đôi chữ 'Arkansas' thành 'Arka nsa s') bằng ranh giới từ Unicode chuẩn.",
-    "Khóa gọn thanh thời gian trên đỉnh màn hình điện thoại về 1 dòng tránh tràn đè lên chữ truyện."
+    "Khôi phục hiển thị thanh thời gian trên đỉnh về nguyên bản như cũ.",
+    "Giữ nguyên fix bỏ chữ in đậm (**...**) / in nghiêng (*...*) trong truyện và sửa lỗi liên kết Wiki bắt nhầm giữa từ."
   ],
   "ota": {
-    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.87.zip",
-    "sizeBytes": 926006
+    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.88.zip",
+    "sizeBytes": 925965
   },
   "downloads": {
     "website": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases",
