@@ -1,17 +1,17 @@
 {
-  "version": "2.1.7",
-  "versionCode": 52,
-  "minNativeVersionCode": 52,
-  "releaseDate": "2026-12-26",
+  "version": "2.1.8",
+  "versionCode": 53,
+  "minNativeVersionCode": 53,
+  "releaseDate": "2026-12-30",
   "changelog": [
-    "Đổi khung avatar trên viên thuốc Hyper Island & thông báo sang dạng hình tròn thẩm mỹ hơn (ic_launcher_round).",
-    "Khôi phục lại định dạng nhãn 'Chạy X / Xong Y' rõ ràng trên Hyper Island.",
-    "Thêm nút bật/ngắt kết nối GCLI ('Ngắt kết nối' / 'Kết nối') ngay trên thẻ Hyper Island & thanh thông báo mà không cần mở app."
+    "Fix lỗi Local API Gateway (cổng 18080) bị chặn CORS preflight trên The Infinity Tale & SillyTavern (thiếu header x-goog-api-client trong Access-Control-Allow-Headers khiến tải được 205 model nhưng gọi lượt bị API Error).",
+    "Tách hẳn thành 2 Tab độc lập ngay trên màn hình chính: [⚡ Trạm PG (GCLI)] và [🌐 Local API] — dùng cái nào sang tab đó, không còn hộp thoại popup chồng chéo và tách riêng hoàn toàn 4 ô thống kê + bảng yêu cầu gần đây + thời gian chạy cho Local API (không trộn chung với Trạm PG).",
+    "Cho phép Local API Gateway chạy độc lập hoàn toàn kể cả khi đã ngắt kết nối Trạm PG GCLI."
   ],
   "ota": {
     "scriptUrl": ""
   },
   "downloads": {
-    "apkUrl": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/pg-v2.1.7/PG-Executor-v2.1.7-VN.apk"
+    "apkUrl": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/pg-v2.1.8/PG-Executor-v2.1.8-VN.apk"
   }
 }
