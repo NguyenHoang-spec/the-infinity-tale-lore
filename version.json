@@ -1,15 +1,16 @@
 {
-  "version": "10.88",
-  "versionCode": 1088,
-  "releaseDate": "2026-12-29",
+  "version": "10.89",
+  "versionCode": 1089,
+  "releaseDate": "2026-12-30",
   "minNativeVersion": "10.13",
   "changelog": [
-    "Khôi phục hiển thị thanh thời gian trên đỉnh về nguyên bản như cũ.",
-    "Giữ nguyên fix bỏ chữ in đậm (**...**) / in nghiêng (*...*) trong truyện và sửa lỗi liên kết Wiki bắt nhầm giữa từ."
+    "Fix triệt để bệnh ngáo trí nhớ / lặp lại đại biến cố cũ: thay cơ chế tóm tắt theo bội số 10 (dễ rớt mất 10 lượt nếu API lỗi) bằng Watermark bất biến (tự bù lại đúng các lượt chưa nén, không bao giờ sót 1 lượt nào).",
+    "Lưu tự động Summary Snapshots khi nén tóm tắt và tự động lùi ngược session.summary + xóa cache khi bấm Hoàn tác (Rollback) hoặc Tạo lại — chấm dứt vĩnh viễn lỗi ký ức tương lai từ nhánh đã rollback tràn sang nhánh mới.",
+    "Bổ sung Mục 5 [SỔ KHÓA BIẾN CỐ ĐÃ KẾT THÚC & NHÂN VẬT ĐÃ TỬ VONG / BẠI LỘ] trong bộ nén Biên Niên Sử và luật Khóa Lịch Sử Bất Biến (4c) áp dụng cho mọi thể loại để AI không bao giờ cho người chết sống lại hay diễn lại sự kiện đã xong."
   ],
   "ota": {
-    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.88.zip",
-    "sizeBytes": 925965
+    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.89.zip",
+    "sizeBytes": 927289
   },
   "downloads": {
     "website": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases",
