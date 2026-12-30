@@ -1,17 +1,15 @@
 {
-  "version": "2.1.8",
-  "versionCode": 53,
-  "minNativeVersionCode": 53,
+  "version": "2.1.9",
+  "versionCode": 54,
+  "minNativeVersionCode": 54,
   "releaseDate": "2026-12-30",
   "changelog": [
-    "Fix lỗi Local API Gateway (cổng 18080) bị chặn CORS preflight trên The Infinity Tale & SillyTavern (thiếu header x-goog-api-client trong Access-Control-Allow-Headers khiến tải được 205 model nhưng gọi lượt bị API Error).",
-    "Tách hẳn thành 2 Tab độc lập ngay trên màn hình chính: [⚡ Trạm PG (GCLI)] và [🌐 Local API] — dùng cái nào sang tab đó, không còn hộp thoại popup chồng chéo và tách riêng hoàn toàn 4 ô thống kê + bảng yêu cầu gần đây + thời gian chạy cho Local API (không trộn chung với Trạm PG).",
-    "Cho phép Local API Gateway chạy độc lập hoàn toàn kể cả khi đã ngắt kết nối Trạm PG GCLI."
+    "Fix lỗi 'HTTP 503: Chưa bắt được BotGuardService' khi chạy Local API Gateway độc lập (tự động kích hoạt khởi tạo chữ ký BotGuard ngay ở lượt gọi Local API đầu tiên & tự tạo lại chữ ký khi hết hạn 401/403 mà không cần kết nối Trạm PG GCLI)."
   ],
   "ota": {
     "scriptUrl": ""
   },
   "downloads": {
-    "apkUrl": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/pg-v2.1.8/PG-Executor-v2.1.8-VN.apk"
+    "apkUrl": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/pg-v2.1.9/PG-Executor-v2.1.9-VN.apk"
   }
 }
