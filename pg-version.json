@@ -1,15 +1,17 @@
 {
-  "version": "2.1.9",
-  "versionCode": 54,
-  "minNativeVersionCode": 54,
+  "version": "2.2.0",
+  "versionCode": 55,
+  "minNativeVersionCode": 55,
   "releaseDate": "2026-12-30",
   "changelog": [
-    "Fix lỗi 'HTTP 503: Chưa bắt được BotGuardService' khi chạy Local API Gateway độc lập (tự động kích hoạt khởi tạo chữ ký BotGuard ngay ở lượt gọi Local API đầu tiên & tự tạo lại chữ ký khi hết hạn 401/403 mà không cần kết nối Trạm PG GCLI)."
+    "Tự động ngắt Trạm PG (GCLI) ngay khi bật Local API Gateway (và ngược lại: bấm kết nối GCLI sẽ tự tắt Local API, không tự nối lại GCLI khi reload trang lúc đang chạy Local API).",
+    "Thông báo chạy nền & Hyper Island cập nhật trực tiếp theo Local API khi đang bật Local API (hiện số Chạy / Xong, Lỗi, Thời gian chạy, Request gần nhất & nút Tắt/Bật Local API ngay trên thanh thông báo).",
+    "Hiển thị rõ chế độ đang dùng (Local API hay GCLI) ngay trên Hyper Island và tiêu đề/nội dung thanh thông báo."
   ],
   "ota": {
     "scriptUrl": ""
   },
   "downloads": {
-    "apkUrl": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/pg-v2.1.9/PG-Executor-v2.1.9-VN.apk"
+    "apkUrl": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases/download/pg-v2.2.0/PG-Executor-v2.2.0-VN.apk"
   }
 }
