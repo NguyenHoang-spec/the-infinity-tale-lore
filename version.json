@@ -1,14 +1,16 @@
 {
-  "version": "10.91",
-  "versionCode": 1091,
+  "version": "10.92",
+  "versionCode": 1092,
   "releaseDate": "2027-01-01",
   "minNativeVersion": "10.13",
   "changelog": [
-    "Thay nút Phóng to toàn màn hình trên thanh trên cùng bằng nút Thinking Mode (chọn nhanh 4 mức: Cao / Trung bình / Thấp / Tắt Thinking) áp dụng trực tiếp cho AI kể chuyện và lưu tự động."
+    "Nâng cấp nút Thinking thành công tắc 1 chạm (TẮT ↔ đúng mức Thinking model đang đặt như XHIGH / HIGH / MED / LOW).",
+    "Vá triệt để lỗi nút TẮT bị đuôi model (-high / [high]) ghi đè ngược trên cả cổng Gemini lẫn OpenAI, gửi tường minh MINIMAL / thinkingBudget: 0 + includeThoughts: false khi tắt.",
+    "Lưu trạng thái Thinking vào từng lượt chơi: khi Hoàn tác (Rollback) từ lượt Thinking về lượt Tắt (hoặc ngược lại) nút tự đồng bộ theo lượt cũ; bấm Tạo lại (Regenerate) vẫn giữ nguyên mức bạn vừa chỉnh."
   ],
   "ota": {
-    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.91.zip",
-    "sizeBytes": 928061
+    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.92.zip",
+    "sizeBytes": 928792
   },
   "downloads": {
     "website": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases",
