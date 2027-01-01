@@ -1,16 +1,14 @@
 {
-  "version": "10.92",
-  "versionCode": 1092,
+  "version": "10.93",
+  "versionCode": 1093,
   "releaseDate": "2027-01-01",
   "minNativeVersion": "10.13",
   "changelog": [
-    "Nâng cấp nút Thinking thành công tắc 1 chạm (TẮT ↔ đúng mức Thinking model đang đặt như XHIGH / HIGH / MED / LOW).",
-    "Vá triệt để lỗi nút TẮT bị đuôi model (-high / [high]) ghi đè ngược trên cả cổng Gemini lẫn OpenAI, gửi tường minh MINIMAL / thinkingBudget: 0 + includeThoughts: false khi tắt.",
-    "Lưu trạng thái Thinking vào từng lượt chơi: khi Hoàn tác (Rollback) từ lượt Thinking về lượt Tắt (hoặc ngược lại) nút tự đồng bộ theo lượt cũ; bấm Tạo lại (Regenerate) vẫn giữ nguyên mức bạn vừa chỉnh."
+    "Căn thẳng hàng thanh trên cùng trên điện thoại và thu gọn nút Thinking về đúng kích thước icon tròn 36×36 (kèm nhãn góc nhỏ OFF / H / XH / M / L) để không bị lệch hay bóp thanh thời gian."
   ],
   "ota": {
-    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.92.zip",
-    "sizeBytes": 928792
+    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.93.zip",
+    "sizeBytes": 928945
   },
   "downloads": {
     "website": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases",
