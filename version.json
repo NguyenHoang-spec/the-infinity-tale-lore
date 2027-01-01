@@ -1,14 +1,14 @@
 {
-  "version": "10.90",
-  "versionCode": 1090,
-  "releaseDate": "2026-12-30",
+  "version": "10.91",
+  "versionCode": 1091,
+  "releaseDate": "2027-01-01",
   "minNativeVersion": "10.13",
   "changelog": [
-    "Nâng cấp Xuất & Nhập Save (cả bản Đầy Đủ lẫn bản Nhẹ _light): tự động đóng gói và khôi phục trọn vẹn kho Wiki RAG (ragFacts) cùng Sự kiện (gameEvents) — bản Đầy Đủ giữ nguyên vector embedding, bản Nhẹ giữ toàn bộ nội dung chữ & mốc thời gian giúp file vẫn siêu gọn mà không mất ký ức RAG."
+    "Thay nút Phóng to toàn màn hình trên thanh trên cùng bằng nút Thinking Mode (chọn nhanh 4 mức: Cao / Trung bình / Thấp / Tắt Thinking) áp dụng trực tiếp cho AI kể chuyện và lưu tự động."
   ],
   "ota": {
-    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.90.zip",
-    "sizeBytes": 927431
+    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.91.zip",
+    "sizeBytes": 928061
   },
   "downloads": {
     "website": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases",
