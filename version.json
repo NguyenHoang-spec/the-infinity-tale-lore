@@ -1,16 +1,14 @@
 {
-  "version": "10.94",
-  "versionCode": 1094,
+  "version": "10.95",
+  "versionCode": 1095,
   "releaseDate": "2027-01-02",
   "minNativeVersion": "10.13",
   "changelog": [
-    "Ghim vĩnh viễn Trục Thiết Lập Cốt Lõi (openingStory) của người chơi lên đầu systemPrompt với ưu tiên cao nhất để AI không bao giờ quên build thế giới sau 10 lượt.",
-    "Hạ plotDirection từ 'BẮT BUỘC' thành dòng sự kiện nền tham khảo và bổ sung luật 4d (Trục Thiết Lập Cốt Lõi & Hiệu Ứng Cánh Bướm thực thụ) giúp cốt truyện chủ động biến đổi, rẽ nhánh thay vì bị hút ngược về đường ray nguyên tác.",
-    "Nâng cấp bộ tóm tắt Biên Niên Sử (summarizeStory) để lưu giữ xuyên suốt các di sản/quy luật cốt lõi và các nhánh biến đổi cánh bướm còn đang vận động."
+    "Sửa lỗi bẻ xuống dòng vô lý các cụm từ/chiêu thức/danh hiệu nằm trong ngoặc kép giữa câu dẫn truyện (chỉ tách dòng khi là lời thoại thực sự của nhân vật, tự động hàn liền lại ngay cả các lượt cũ đã lưu)."
   ],
   "ota": {
-    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.94.zip",
-    "sizeBytes": 929782
+    "url": "https://raw.githubusercontent.com/NguyenHoang-spec/the-infinity-tale-lore/main/ota/ota-v10.95.zip",
+    "sizeBytes": 930609
   },
   "downloads": {
     "website": "https://github.com/NguyenHoang-spec/the-infinity-tale-lore/releases",
